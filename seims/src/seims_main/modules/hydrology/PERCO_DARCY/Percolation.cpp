@@ -71,7 +71,7 @@ int Percolation_DARCY::Execute() {
             float excessDepth = 0.f;
 
             if (currentMoisture > m_FieldCapacity[i][j]) {
-                // the water exceeds the porosity is added to percolation directly
+                // Route supersaturated water to percolation, with optional bottom excess diversion to soil routing.
 				if (currentMoisture > m_Porosity[i][j]) {
                     excessDepth = (currentMoisture - m_Porosity[i][j]) * layerThickness;
                     float fastDepth = 0.f;

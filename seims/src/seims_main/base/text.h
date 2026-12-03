@@ -606,9 +606,9 @@ CONST_CHARS_LIST VAR_GRRE[] = {"GRRE", ""};
 CONST_CHARS_LIST VAR_GRZ_DAYS[] = {"grz_days", "number of days cell has been grazed"}; /// m_nGrazDays
 CONST_CHARS_LIST VAR_GRZ_FLAG[] = {"grz_flag", "grazing flag for cell"}; /// m_grazFlag
 CONST_CHARS_LIST VAR_GSI[] = {"gsi", "maximum stomatal conductance at high solar radiation and low vpd"};
-CONST_CHARS_LIST VAR_GW_KG[] = {"kg", "baseflow recession coefficient"};
+CONST_CHARS_LIST VAR_GW_KG[] = {"Kg", "baseflow recession coefficient"};
 CONST_CHARS_LIST VAR_GW_Q[] = {"GW", "groundwater contribution to stream flow"};
-CONST_CHARS_LIST VAR_GW0[] = {"GW0", "initial ground water storage"};
+CONST_CHARS_LIST VAR_GW0[] = {"gw0", "initial ground water storage"};
 CONST_CHARS_LIST VAR_GWMAX[] = {"GWMAX", "maximum ground water storage"};
 CONST_CHARS_LIST VAR_GWSOLP_CONC[] = {"gwsolp_conc", "soluble P concentration in groundwater"}; /// m_gwSolPConc
 CONST_CHARS_LIST VAR_GWSOLP[] = {"gwsolp", "soluble P amount in groundwater"}; /// m_gwSolP
@@ -658,7 +658,7 @@ CONST_CHARS_LIST VAR_FAST_RATIO[] = {"FAST_RATIO", "Upper bypass fraction for ev
 CONST_CHARS_LIST VAR_ANISOTROPY[] = {"ANISOTROPY", "Horizontal to vertical saturated conductivity ratio for interflow"};
 CONST_CHARS_LIST VAR_MACROPORE_FACTOR[] = {"MACROPORE_FACTOR", "Macropore conductivity multiplier for event-mobile interflow"};
 CONST_CHARS_LIST VAR_KH_RATIO[] = {
-    "KH_RATIO", "ratio of lateral to vertical saturated hydraulic conductivity"};
+    "Kh_ratio", "ratio of lateral to vertical saturated hydraulic conductivity"};
 CONST_CHARS_LIST VAR_LAG_SNOW[] = {"lag_snow", "Snow temperature lag factor"};
 CONST_CHARS_LIST VAR_LAIDAY[] = {"LAIDAY", "Leaf area index of current day"}; /// m_lai
 CONST_CHARS_LIST VAR_LAIINIT[] = {"LAI_INIT", "initial leaf area index of transplants"}; /// m_initLai
@@ -1264,30 +1264,30 @@ CONST_CHARS_LIST M_SSR_KIT[] = {"SSR_KIT", "Saturated soil routing with bottom e
 CONST_CHARS_LIST VAR_K_LAT_RATIO[] = {
     "K_LAT_RATIO", "ratio of lateral to vertical saturated hydraulic conductivity"};
 CONST_CHARS_LIST VAR_BEDROCK_KV[] = {
-    "BEDROCK_KV", "vertical saturated hydraulic conductivity of the soil-bedrock interface"};
+    "Bedrock_kv", "vertical saturated hydraulic conductivity of the soil-bedrock interface"};
 CONST_CHARS_LIST VAR_IF_VELOCITY[] = {
     "IF_VELOCITY", "legacy explicit interflow celerity override; nonpositive uses Kh*S/Sy"};
 CONST_CHARS_LIST VAR_K_DECAY_FACTOR[] = {
-    "K_DECAY_FACTOR", "dimensionless lateral conductivity decay lambda=mD"};
+    "K_decay_factor", "dimensionless lateral conductivity decay lambda=mD"};
 CONST_CHARS_LIST VAR_DEPTH_THRESHOLD_RATIO[] = {
-    "DEPTH_THRESHOLD_RATIO", "relative depth threshold z_t/D for two-part transmissivity"};
+    "Depth_threshold_ratio", "relative depth threshold z_t/D for two-part transmissivity"};
 CONST_CHARS_LIST VAR_GRADIENT_MODE[] = {
     "GRADIENT_MODE", "lateral gradient mode: 0 terrain slope, 1 water-table head"};
 
 CONST_CHARS_LIST VAR_SOIL_BEDROCK_FASTFLOW_FLAG[] = {
-    "SOIL_BEDROCK_FASTFLOW_FLAG", "Enable bottom fast routing: 0 off and 1 on"};
+    "Soil_bedrock_fastflow_flag", "Enable bottom fast routing: 0 off and 1 on"};
 CONST_CHARS_LIST VAR_BOTTOM_EXCESS_RATIO_THRESHOLD[] = {
-    "BOTTOM_EXCESS_RATIO_THRESHOLD", "Bottom excess divided by bottom pore capacity"};
+    "Bottom_excess_ratio_threshold", "Bottom excess divided by bottom pore capacity"};
 CONST_CHARS_LIST VAR_BOTTOM_FAST_FRACTION[] = {
-    "BOTTOM_FAST_FRACTION", "Fraction of triggered bottom excess routed through soil"};
+    "Bottom_fast_fraction", "Fraction of triggered bottom excess routed through soil"};
 CONST_CHARS_LIST VAR_BOTTOM_SAT_EXCESS[] = {
     "BOTTOM_SAT_EXCESS", "Bottom excess retained for saturated soil routing"};
 CONST_CHARS_LIST VAR_SHALLOW_TRIGGER_MM[] = {
-    "SHALLOW_TRIGGER_MM", "Deep storage threshold for shallow recharge"};
+    "Shallow_trigger_mm", "Deep storage threshold for shallow recharge"};
 CONST_CHARS_LIST VAR_SHALLOW_FRACTION[] = {
-    "SHALLOW_FRACTION", "Fraction of recharge entering shallow storage"};
+    "Shallow_fraction", "Fraction of recharge entering shallow storage"};
 CONST_CHARS_LIST VAR_SHALLOW_TAU_H[] = {
-    "SHALLOW_TAU_H", "Shallow storage release time constant"};
+    "Shallow_tau_h", "Shallow storage release time constant"};
 CONST_CHARS_LIST VAR_SBQSH[] = {"SBQSH", "Shallow groundwater discharge"};
 CONST_CHARS_LIST VAR_SBSSH[] = {"SBSSH", "Shallow groundwater storage"};
 

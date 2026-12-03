@@ -593,13 +593,13 @@ void SSR_KIT::SetValue(const char* key, const FLTPT value) {
     } else if (StringMatch(sk, VAR_K_DECAY_FACTOR[0])) {
         if (!std::isfinite(value) || value < 0.) {
             throw ModelException(M_SSR_KIT[0], "SetValue",
-                                 "K_DECAY_FACTOR must be finite and nonnegative.");
+                                 "K_decay_factor must be finite and nonnegative.");
         }
         m_decayFactor = value;
     } else if (StringMatch(sk, VAR_DEPTH_THRESHOLD_RATIO[0])) {
         if (!std::isfinite(value) || value <= 0. || value >= 1.) {
             throw ModelException(M_SSR_KIT[0], "SetValue",
-                                 "DEPTH_THRESHOLD_RATIO must be between 0 and 1.");
+                                 "Depth_threshold_ratio must be between 0 and 1.");
         }
         m_depthThresholdRatio = value;
     } else if (StringMatch(sk, VAR_GRADIENT_MODE[0])) {
