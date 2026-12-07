@@ -72,7 +72,7 @@ typedef float FLTPT;
 * \brief Algorithm of flow direction
 */
 enum flowDirTypes {
-    FD_D8 = 0,    /**< Default, D8 single flow direction */
+    FD_D8 = 0,    /**<Default, D8 single flow direction */
     FD_Dinf = 1,  /**< Dinf (Tarboton, 1997) */
     FD_MFDmd = 2, /**< MFD-md (Qin et al., 2007) */
     FD_USER = 3   /**< Any flow direction algorithm name */
@@ -493,10 +493,10 @@ class GridLayeringD8: public GridLayering {
 public:
 #ifdef USE_MONGODB
     GridLayeringD8(int id, MongoGridFs* gfs, const char* out_dir,
-                   const char* stream_file=nullptr);
+                   const char* stream_file=nullptr, string fdir_name="D8");
 #endif
     GridLayeringD8(int id, const char* out_dir, const char* in_file,
-                   const char* mask_file=nullptr, const char* stream_file=nullptr);
+                   const char* mask_file=nullptr, const char* stream_file=nullptr, string fdir_name="D8");
 
     ~GridLayeringD8();
 

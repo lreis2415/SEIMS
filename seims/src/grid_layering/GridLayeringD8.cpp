@@ -2,11 +2,15 @@
 
 #ifdef USE_MONGODB
 GridLayeringD8::GridLayeringD8(const int id, MongoGridFs* gfs, const char* out_dir,
-                               const char* stream_file/*=nullptr*/) :
+                               const char* stream_file/*=nullptr*/,
+                               string fdir_name/*="D8"*/) :
     GridLayering(id, gfs, out_dir) {
-    fdtype_str_ = "D8";
+    fdtype_str_ = GetUpper(fdir_name);
     string prefix = ValueToString(subbasin_id_);
     flowdir_name_ = prefix + "_FLOW_DIR";
+    if (!StringMatch(fdtype_str_, "D8")) {
+        flowdir_name_ += "_" + fdtype_str_;
+    }
     mask_name_ = prefix + "_SUBBASIN";
     stream_file_ = stream_file;
     OutputFilenames();
@@ -14,9 +18,10 @@ GridLayeringD8::GridLayeringD8(const int id, MongoGridFs* gfs, const char* out_d
 #endif
 
 GridLayeringD8::GridLayeringD8(int id, const char* out_dir, const char* in_file,
-                               const char* mask_file/*=nullptr*/, const char* stream_file/*=nullptr*/) :
+                               const char* mask_file/*=nullptr*/, const char* stream_file/*=nullptr*/,
+                               string fdir_name/*="D8"*/):
     GridLayering(id, out_dir) {
-    fdtype_str_ = "D8";
+    fdtype_str_ = GetUpper(fdir_name);
     flowdir_name_ = in_file;
     mask_name_ = mask_file;
     stream_file_ = stream_file;

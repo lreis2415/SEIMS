@@ -33,27 +33,28 @@ void Usage(const string& error_msg = "") {
     if (!error_msg.empty()) {
         cout << "FAILURE: " << error_msg << endl << endl;
     }
-    cout << " Usage: grid_layering -alg <flow_direction_algorithm> -outdir <output_dir> "
+    cout << " Usage: grid_layering -alg <SFD|MFD|Dinf> "
+            "[-name <algorithm_name>] -outdir <output_dir> "
             "[-mask <mask_raster>] [-stream <stream_shp>] [-dem <dem_raster>] "
             "[-decimals <decimals>] "
             "[-file <input_dir> <corenames> <nsubbasin>] "
             "[-mongo <ip> <port> <database_name> <gridfs_name> <nsubbasin>] " << endl << endl;
-    cout << "Available flow direction algorithms include d8, dinf, and mfdmd." << endl;
-    cout << "Ex.1. grid_layering -alg d8 -outdir d:/tmp -file d:/test/fd_rasters flow_dir.tif 0" << endl;
+    cout << "'-name' is required for SFD and MFD, and is not used for Dinf." << endl;
+    cout << "Ex.1. grid_layering -alg SFD -name D8 -outdir d:/tmp -file d:/test/fd_rasters flow_dir.tif 0" << endl;
     cout << "Ex.2. grid_layering -alg dinf -outdir d:/tmp -mask d:/tmp/mask.tif -file "
-            "d:/test/fd_rasters flow_dir_dinf.tif,flow_dir_angle_dinf.tif" << endl;
+            "d:/test/fd_rasters flow_dir_dinf.tif,weight_dinf.tif 0" << endl;
     cout << "Ex.3. grid_layering -alg dinf -outdir d:/tmp -mongo 127.0.0.1 27017 "
             "model_dianbu2_30m_demo SPATIAL 15" << endl;
-    cout << "Ex.4. grid_layering -alg mfdmd -outdir d:/tmp -mask d:/test/mask.tif "
+    cout << "Ex.4. grid_layering -alg MFD -name MFDmd -outdir d:/tmp -mask d:/test/mask.tif "
             "-stream d:/test/stream.shp -file d:/test/fd_rasters mfdmd.tif,mfdfraction.tif 0"
             << endl << endl;
     exit(1);
 }
 
 flowDirTypes MatchFlowDirAlg(const char* algstr) {
-    if (StringMatch(algstr, "d8")) return FD_D8;
+    if (StringMatch(algstr, "SFD")) return FD_D8;
     if (StringMatch(algstr, "dinf")) return FD_Dinf;
-    if (StringMatch(algstr, "mfdmd")) return FD_MFDmd;
+    if (StringMatch(algstr, "MFD")) return FD_MFDmd;
     return FD_USER;
 }
 
@@ -63,8 +64,8 @@ int main(int argc, char** argv) {
     /// Register GDAL drivers, REQUIRED!
     // GDALAllRegister(); // Moved to gdal_handler.h! By lj 2025-09-04
     /// Define input arguments
-    string fdstr = "d8";
-    flowDirTypes fdtype = FD_D8;
+    string fdstr ;
+    flowDirTypes fdtype = FD_USER;
     const char* out_dir = nullptr;
     bool from_file = false; // Use file for input flow direction data
     string mask_file; // Mask raster file, if from_file is true and mask_file is not specified, use input file instead
@@ -93,12 +94,20 @@ int main(int argc, char** argv) {
         if (StringMatch(argv[i], "-alg")) {
             i++;
             if (argc > i) {
-                fdstr = GetUpper(argv[i]);
                 fdtype = MatchFlowDirAlg(argv[i]);
                 i++;
             } else {
                 Usage("No argument followed '-alg'!");
             }
+        } else if (StringMatch(argv[i], "-name")) {
+            i++;
+            if (argc > i) {
+                fdstr = GetUpper(argv[i]);
+                i++;
+            } else {
+                Usage("No argument followed '-name'!");
+            }
+
         } else if (StringMatch(argv[i], "-outdir")) {
             i++;
             if (argc > i) {
@@ -170,6 +179,17 @@ int main(int argc, char** argv) {
             Usage("The above input argument not matched!");
         }
     }
+    if(fdtype == FD_USER){
+        Usage("'-alg' must be SFD, MFD, or Dinf.");
+    }
+    if (fdtype == FD_Dinf) {
+        if (!fdstr.empty()) {
+            Usage("Dinf does not require '-name'; use '-alg Dinf'.");
+        }
+        fdstr = "DINF";
+    } else if (fdstr.empty()) {
+        Usage("'-name' is required for SFD and MFD.");
+    }
     if (n_subbasins < 0) {
         Usage("Subbasin count must be greater than 0!");
     }
@@ -185,7 +205,7 @@ int main(int argc, char** argv) {
             string in_file = input_dir + SEP + core_names;
             if (mask_file.empty()) mask_file = in_file;
             GridLayeringD8* grid_lyr_d8 = new GridLayeringD8(n_subbasins, out_dir, in_file.c_str(),
-                                                             mask_file.c_str(), stream_file.c_str());
+                                                             mask_file.c_str(), stream_file.c_str(),fdstr);
             grid_lyr_d8->Execute();
             delete grid_lyr_d8;
         } else if (fdtype == FD_Dinf) {
@@ -202,9 +222,9 @@ int main(int argc, char** argv) {
                                                                    decimals);
             grid_lyr_dinf->Execute();
             delete grid_lyr_dinf;
-        } else if (fdtype == FD_MFDmd || fdtype == FD_USER) {
+        } else if (fdtype == FD_MFDmd) {
             vector<string> in_files = SplitString(core_names, ',');
-            if (in_files.size() != 2) Usage("Two input files are required for MFD-md model!");
+            if (in_files.size() != 2) Usage("Two input files are required for MFD model!");
             string cfdir_file = input_dir + SEP + in_files[0];
             string ffrac_file = input_dir + SEP + in_files[1];
             if (mask_file.empty()) mask_file = cfdir_file;
@@ -218,7 +238,7 @@ int main(int argc, char** argv) {
                                                                       fdstr);
             grid_lyr_mfdmd->Execute();
             delete grid_lyr_mfdmd;
-        } else Usage("Unsupported flow direction algorithm!");
+        } else Usage("Unsupported flow direction type!");
     }
 #ifdef USE_MONGODB
     else if (from_mongo) {
@@ -230,7 +250,7 @@ int main(int argc, char** argv) {
         for (int idx = subbasin_start_id; idx <= n_subbasins; idx++) {
             if (fdtype == FD_D8) {
                 GridLayeringD8* grid_lyr_d8 = new GridLayeringD8(idx, gfs, out_dir,
-                                                                 stream_file.c_str());
+                                                                 stream_file.c_str(),fdstr);
                 grid_lyr_d8->Execute();
                 delete grid_lyr_d8;
             } else if (fdtype == FD_Dinf) {
@@ -239,14 +259,14 @@ int main(int argc, char** argv) {
                                                                        decimals);
                 grid_lyr_dinf->Execute();
                 delete grid_lyr_dinf;
-            } else if (fdtype == FD_MFDmd || fdtype == FD_USER) {
+            } else if (fdtype == FD_MFDmd) {
                 GridLayeringMFDmd* grid_lyr_mfdmd = new GridLayeringMFDmd(idx, gfs, out_dir,
                                                                           stream_file.c_str(),
                                                                           decimals,
                                                                           fdstr);
                 grid_lyr_mfdmd->Execute();
                 delete grid_lyr_mfdmd;
-            } else Usage("Unsupported flow direction algorithm!");
+            } else Usage("Unsupported flow direction type!");
         }
         // clean up
         delete gfs;

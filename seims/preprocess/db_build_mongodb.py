@@ -172,11 +172,13 @@ class ImportMongodbClass(object):
         """Invoke grid layering program."""
         layering_dir = cfg.dirs.layerinfo
         UtilClass.mkdir(layering_dir)
-        for alg in ['d8', 'dinf', 'mfdmd']:
-            str_cmd = ('"%s/grid_layering" -alg %s -stream %s -outdir %s '
+        for alg_args in ['-alg SFD -name D8',
+                         '-alg Dinf',
+                         '-alg MFD -name MFDmd']:
+            str_cmd = ('"%s/grid_layering" %s -stream %s -outdir %s '
                        '-decimals %d '
                        '-mongo %s %d %s %s %d') %\
-                      (cfg.seims_bin, alg, cfg.vecs.reach, layering_dir,
+                      (cfg.seims_bin, alg_args, cfg.vecs.reach, layering_dir,
                        decimals,
                        cfg.hostname, cfg.port,
                        cfg.spatial_db, DBTableNames.gridfs_spatial, n_subbasins)
