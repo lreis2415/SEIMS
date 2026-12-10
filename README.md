@@ -44,6 +44,50 @@ SEIMS is still being developing and any constructive feedback
 Users are highly recommended to take a look at the automatic workflow of installation and testing of SEIMS on Windows, Linux, and macOS through GitHub actions. The configuration yml scripts are located in `SEIMS/.github/workflows`.
 The detailed instruction for installing SEIMS can be found [here](https://lreis2415.github.io/SEIMS/download_installation.html).
 
+## Reproduce the Andrews Forest experiment
+
+The case covers the 1994 and 2007 storms. Each of the three parameter sets (`P_D8`, `P_DINF`, `P_MFDMD`) is run with D8, DINF, and MFDMD. The supplied spatial and climate data are the finalized inputs used in the experiment. Each simulation has a 14 day warmup and a 300 second time step. Run the commands below from the repository root.
+
+1. Create the Python environment and start a local MongoDB server. The case defaults to `127.0.0.1:27017` and creates `andrews_reproduce` and `andrews_reproduce_climate`. Use unused database names for the first import. For a different port, update `PORT` in the case INI files.
+
+   ```sh
+   conda env create -f environment.yml
+   conda activate pyseims-andrews
+   ```
+
+2. Build and install SEIMS. CMake needs a C++ compiler, MPI, GDAL and the MongoDB C driver with libbson. Use a compiler with OpenMP support for the OMP executable. If CMake cannot find the dependencies, set `GDAL_INCLUDE_DIR`, `GDAL_LIBRARY`, `BSON_ROOT` and `MONGOC_ROOT` to their local locations. On macOS with Homebrew LLVM, also set `CMAKE_C_COMPILER`, `CMAKE_CXX_COMPILER` and `LLVM_ROOT_DIR`. The case imports the supplied grids directly, so the build can omit the TauDEM tools.
+
+   ```sh
+   cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DBUILD_TAUDEMEXT=OFF
+   cmake --build build --config Release --parallel 4
+   cmake --install build --config Release
+   ```
+
+   When building on macOS with GDAL from the active Conda environment, add `-DGDAL_INCLUDE_DIR="$CONDA_PREFIX/include" -DGDAL_LIBRARY="$CONDA_PREFIX/lib/libgdal.dylib" -DCMAKE_INSTALL_RPATH="$CONDA_PREFIX/lib"` to the configure command. Use `$CONDA_PREFIX/share/gdal` and `$CONDA_PREFIX/share/proj` for `GDAL_DATA` and `PROJ_DATA` if needed.
+
+   The supplied INI files expect the executable under `build/bin`. If the program is installed elsewhere, set `BIN_DIR` in the run and postprocess INI files to the installed executable directory.
+
+3. Run the preprocessing entry once to build the two databases. Then run the model and postprocessor. The example uses the `P_D8` parameter set and D8 flow directions for 1994.
+
+   ```sh
+   python seims/preprocess/main.py -ini data/AndrewsForest/model_configs/preprocess.ini
+   python seims/run_seims.py -ini data/AndrewsForest/model_configs/run/P_D8_D8_1994.ini
+   python seims/postprocess/main.py -ini data/AndrewsForest/model_configs/postprocess/P_D8_D8_1994.ini
+   ```
+
+   For another combination, use the matching `parameter_set_flow_year.ini` files in `run/` and `postprocess/`. For all 18 combinations on macOS or Linux, run the following after preprocessing.
+
+   ```sh
+   for cfg in data/AndrewsForest/model_configs/run/*.ini; do
+     python seims/run_seims.py -ini "$cfg" || break
+     python seims/postprocess/main.py -ini "data/AndrewsForest/model_configs/postprocess/$(basename "$cfg")" || break
+   done
+   ```
+
+Each run writes to its own `OUTPUT` directory under `data/AndrewsForest/andrews_reproduce/`. Use `Q.txt` for simulated outlet discharge and `Q_statistics.json` for event statistics. The postprocessor also writes a comparison CSV and hydrographs. The `P_D8` configurations additionally write soil water rasters for five event stages. Compare the statistics with the [18 reference rows](data/AndrewsForest/reference/matrix_metrics.csv). The warmup is excluded from the reported statistics.
+
+The experiment uses precipitation, air temperature and discharge observations from the H.J. Andrews Experimental Forest research program. The supplied weather and discharge series were prepared for the case time windows and the model time step. [Precipitation (MS004)](https://andrewsforest.oregonstate.edu/data/datacatalog/MS004) · [Air temperature (MS001)](https://andrewsforest.oregonstate.edu/data/datacatalog/MS001) · [Discharge (HF004)](https://andrewsforest.oregonstate.edu/data/datacatalog/HF004).
+
 ## Selected peer-reviewed papers
 
 ### Watershed modeling framework

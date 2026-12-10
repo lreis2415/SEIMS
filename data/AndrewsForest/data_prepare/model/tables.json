@@ -1,0 +1,38 @@
+[
+  {
+    "collection": "PARAMETERS",
+    "path": "model/PARAMETERS.json",
+    "date_columns": [],
+    "rows": 253
+  },
+  {
+    "collection": "REACHES",
+    "path": "model/REACHES.json",
+    "date_columns": [],
+    "rows": 19
+  },
+  {
+    "collection": "SITELIST",
+    "path": "model/SITELIST.json",
+    "date_columns": [],
+    "rows": 80
+  },
+  {
+    "collection": "FILE_OUT",
+    "path": "model/FILE_OUT.json",
+    "date_columns": [],
+    "rows": 160
+  },
+  {
+    "collection": "SOILLOOKUP",
+    "path": "model/SOILLOOKUP.json",
+    "date_columns": [],
+    "rows": 61
+  },
+  {
+    "collection": "LANDUSELOOKUP",
+    "path": "model/LANDUSELOOKUP.json",
+    "date_columns": [],
+    "rows": 109
+  }
+]

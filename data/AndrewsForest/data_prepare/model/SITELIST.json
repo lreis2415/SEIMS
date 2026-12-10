@@ -1,0 +1,562 @@
+[
+  {
+    "SUBBASINID": 0,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "M",
+    "SITELIST": "101,102,103,104,105,106,107,108"
+  },
+  {
+    "SUBBASINID": 0,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "M",
+    "SITELIST": "101,102,103,104,105,106,107,108"
+  },
+  {
+    "SUBBASINID": 7,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "M",
+    "SITELIST": "103,106,107,108"
+  },
+  {
+    "SUBBASINID": 1,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "M",
+    "SITELIST": "101,103,106,107"
+  },
+  {
+    "SUBBASINID": 2,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "M",
+    "SITELIST": "103,108"
+  },
+  {
+    "SUBBASINID": 3,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "M",
+    "SITELIST": "103,108"
+  },
+  {
+    "SUBBASINID": 8,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "M",
+    "SITELIST": "101,103,106"
+  },
+  {
+    "SUBBASINID": 13,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "M",
+    "SITELIST": "103"
+  },
+  {
+    "SUBBASINID": 16,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "M",
+    "SITELIST": "102,103,108"
+  },
+  {
+    "SUBBASINID": 9,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "M",
+    "SITELIST": "101,106"
+  },
+  {
+    "SUBBASINID": 4,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "M",
+    "SITELIST": "101,103"
+  },
+  {
+    "SUBBASINID": 10,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "M",
+    "SITELIST": "101,105"
+  },
+  {
+    "SUBBASINID": 15,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "M",
+    "SITELIST": "101,105"
+  },
+  {
+    "SUBBASINID": 17,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "M",
+    "SITELIST": "101,102"
+  },
+  {
+    "SUBBASINID": 14,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "M",
+    "SITELIST": "102,103,108"
+  },
+  {
+    "SUBBASINID": 5,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "M",
+    "SITELIST": "102"
+  },
+  {
+    "SUBBASINID": 18,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "M",
+    "SITELIST": "101,102,103"
+  },
+  {
+    "SUBBASINID": 19,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "M",
+    "SITELIST": "102,104"
+  },
+  {
+    "SUBBASINID": 11,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "M",
+    "SITELIST": "101,102,105"
+  },
+  {
+    "SUBBASINID": 6,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "M",
+    "SITELIST": "101,105"
+  },
+  {
+    "SUBBASINID": 12,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "M",
+    "SITELIST": "101,105"
+  },
+  {
+    "SUBBASINID": 7,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "M",
+    "SITELIST": "103,106,107,108"
+  },
+  {
+    "SUBBASINID": 1,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "M",
+    "SITELIST": "101,103,106,107"
+  },
+  {
+    "SUBBASINID": 2,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "M",
+    "SITELIST": "103,108"
+  },
+  {
+    "SUBBASINID": 3,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "M",
+    "SITELIST": "103,108"
+  },
+  {
+    "SUBBASINID": 8,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "M",
+    "SITELIST": "101,103,106"
+  },
+  {
+    "SUBBASINID": 13,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "M",
+    "SITELIST": "103"
+  },
+  {
+    "SUBBASINID": 16,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "M",
+    "SITELIST": "102,103,108"
+  },
+  {
+    "SUBBASINID": 9,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "M",
+    "SITELIST": "101,106"
+  },
+  {
+    "SUBBASINID": 4,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "M",
+    "SITELIST": "101,103"
+  },
+  {
+    "SUBBASINID": 10,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "M",
+    "SITELIST": "101,105"
+  },
+  {
+    "SUBBASINID": 15,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "M",
+    "SITELIST": "101,105"
+  },
+  {
+    "SUBBASINID": 17,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "M",
+    "SITELIST": "101,102"
+  },
+  {
+    "SUBBASINID": 14,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "M",
+    "SITELIST": "102,103,108"
+  },
+  {
+    "SUBBASINID": 5,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "M",
+    "SITELIST": "102"
+  },
+  {
+    "SUBBASINID": 18,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "M",
+    "SITELIST": "101,102,103"
+  },
+  {
+    "SUBBASINID": 19,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "M",
+    "SITELIST": "102,104"
+  },
+  {
+    "SUBBASINID": 11,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "M",
+    "SITELIST": "101,102,105"
+  },
+  {
+    "SUBBASINID": 6,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "M",
+    "SITELIST": "101,105"
+  },
+  {
+    "SUBBASINID": 12,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "M",
+    "SITELIST": "101,105"
+  },
+  {
+    "SUBBASINID": 0,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "P",
+    "SITELIST": "1,2"
+  },
+  {
+    "SUBBASINID": 0,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "P",
+    "SITELIST": "1,2"
+  },
+  {
+    "SUBBASINID": 7,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "P",
+    "SITELIST": "2"
+  },
+  {
+    "SUBBASINID": 1,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "P",
+    "SITELIST": "2"
+  },
+  {
+    "SUBBASINID": 2,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "P",
+    "SITELIST": "2"
+  },
+  {
+    "SUBBASINID": 3,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "P",
+    "SITELIST": "2"
+  },
+  {
+    "SUBBASINID": 8,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "P",
+    "SITELIST": "2"
+  },
+  {
+    "SUBBASINID": 13,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "P",
+    "SITELIST": "2"
+  },
+  {
+    "SUBBASINID": 16,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "P",
+    "SITELIST": "1,2"
+  },
+  {
+    "SUBBASINID": 9,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "P",
+    "SITELIST": "2"
+  },
+  {
+    "SUBBASINID": 4,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "P",
+    "SITELIST": "2"
+  },
+  {
+    "SUBBASINID": 10,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "P",
+    "SITELIST": "2"
+  },
+  {
+    "SUBBASINID": 15,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "P",
+    "SITELIST": "2"
+  },
+  {
+    "SUBBASINID": 17,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "P",
+    "SITELIST": "2"
+  },
+  {
+    "SUBBASINID": 14,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "P",
+    "SITELIST": "1,2"
+  },
+  {
+    "SUBBASINID": 5,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "P",
+    "SITELIST": "1,2"
+  },
+  {
+    "SUBBASINID": 18,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "P",
+    "SITELIST": "1,2"
+  },
+  {
+    "SUBBASINID": 19,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "P",
+    "SITELIST": "1"
+  },
+  {
+    "SUBBASINID": 11,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "P",
+    "SITELIST": "2"
+  },
+  {
+    "SUBBASINID": 6,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "P",
+    "SITELIST": "2"
+  },
+  {
+    "SUBBASINID": 12,
+    "DB": "archive_climate",
+    "MODE": "DAILY",
+    "TYPE": "P",
+    "SITELIST": "2"
+  },
+  {
+    "SUBBASINID": 7,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "P",
+    "SITELIST": "2"
+  },
+  {
+    "SUBBASINID": 1,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "P",
+    "SITELIST": "2"
+  },
+  {
+    "SUBBASINID": 2,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "P",
+    "SITELIST": "2"
+  },
+  {
+    "SUBBASINID": 3,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "P",
+    "SITELIST": "2"
+  },
+  {
+    "SUBBASINID": 8,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "P",
+    "SITELIST": "2"
+  },
+  {
+    "SUBBASINID": 13,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "P",
+    "SITELIST": "2"
+  },
+  {
+    "SUBBASINID": 16,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "P",
+    "SITELIST": "1,2"
+  },
+  {
+    "SUBBASINID": 9,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "P",
+    "SITELIST": "2"
+  },
+  {
+    "SUBBASINID": 4,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "P",
+    "SITELIST": "2"
+  },
+  {
+    "SUBBASINID": 10,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "P",
+    "SITELIST": "2"
+  },
+  {
+    "SUBBASINID": 15,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "P",
+    "SITELIST": "2"
+  },
+  {
+    "SUBBASINID": 17,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "P",
+    "SITELIST": "2"
+  },
+  {
+    "SUBBASINID": 14,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "P",
+    "SITELIST": "1,2"
+  },
+  {
+    "SUBBASINID": 5,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "P",
+    "SITELIST": "1,2"
+  },
+  {
+    "SUBBASINID": 18,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "P",
+    "SITELIST": "1,2"
+  },
+  {
+    "SUBBASINID": 19,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "P",
+    "SITELIST": "1"
+  },
+  {
+    "SUBBASINID": 11,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "P",
+    "SITELIST": "2"
+  },
+  {
+    "SUBBASINID": 6,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "P",
+    "SITELIST": "2"
+  },
+  {
+    "SUBBASINID": 12,
+    "DB": "archive_climate",
+    "MODE": "STORM",
+    "TYPE": "P",
+    "SITELIST": "2"
+  }
+]

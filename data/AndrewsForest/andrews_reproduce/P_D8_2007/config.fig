@@ -1,0 +1,11 @@
+### Optional bottom fast routing; leave existing model configurations unchanged.
+0 | TimeSeries | | TSD_RD
+0 | Interpolation_0 | Thiessen | ITP
+0 | Interception | Maximum Canopy Storage | PI_MCS
+3 | Infiltration | GreenAmpt | SUR_SGA
+4 | Depression storage | Fill | DEP_FS
+5 | percolation | Darcy method | PERCO_DARCY
+6 | interflow | saturated soil routing | SSR_KIT
+7 | Overland flow | IKW overland | IKW_OL
+8 | groundwater | reservoir method | GW_RSVR
+9 | ChannelRouting | IKW method | IKW_CH

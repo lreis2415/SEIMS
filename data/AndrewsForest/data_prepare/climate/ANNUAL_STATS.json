@@ -1,0 +1,3544 @@
+[
+  {
+    "VALUE": 2786.8,
+    "STATIONID": 101,
+    "Y": -9999.0,
+    "UNIT": "heat units",
+    "TYPE": "PHU0"
+  },
+  {
+    "VALUE": 1139.6,
+    "STATIONID": 101,
+    "Y": 1995,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 188.9,
+    "STATIONID": 101,
+    "Y": 2019,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2532.5,
+    "STATIONID": 101,
+    "Y": 2011,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2697.9,
+    "STATIONID": 101,
+    "Y": 2008,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2741.4,
+    "STATIONID": 101,
+    "Y": 2010,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2804.2,
+    "STATIONID": 101,
+    "Y": 2017,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2817.0,
+    "STATIONID": 101,
+    "Y": 2012,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2833.6,
+    "STATIONID": 101,
+    "Y": 2007,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2869.0,
+    "STATIONID": 101,
+    "Y": 2009,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2918.6,
+    "STATIONID": 101,
+    "Y": 2013,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2919.0,
+    "STATIONID": 101,
+    "Y": 1999,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2932.7,
+    "STATIONID": 101,
+    "Y": 2006,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2947.9,
+    "STATIONID": 101,
+    "Y": 2000,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2967.5,
+    "STATIONID": 101,
+    "Y": 2005,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2989.9,
+    "STATIONID": 101,
+    "Y": 2016,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3021.7,
+    "STATIONID": 101,
+    "Y": 2002,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3022.9,
+    "STATIONID": 101,
+    "Y": 2001,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3041.2,
+    "STATIONID": 101,
+    "Y": 1998,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3049.3,
+    "STATIONID": 101,
+    "Y": 2004,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3086.1,
+    "STATIONID": 101,
+    "Y": 2018,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3105.1,
+    "STATIONID": 101,
+    "Y": 1997,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3118.4,
+    "STATIONID": 101,
+    "Y": 1996,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3223.0,
+    "STATIONID": 101,
+    "Y": 2003,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3254.8,
+    "STATIONID": 101,
+    "Y": 2014,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3448.8,
+    "STATIONID": 101,
+    "Y": 2015,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 1.2,
+    "STATIONID": 101,
+    "Y": 2019,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 5.2,
+    "STATIONID": 101,
+    "Y": 2017,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 5.6,
+    "STATIONID": 101,
+    "Y": 2004,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.7,
+    "STATIONID": 101,
+    "Y": 2011,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.9,
+    "STATIONID": 101,
+    "Y": 2008,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.3,
+    "STATIONID": 101,
+    "Y": 2010,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.4,
+    "STATIONID": 101,
+    "Y": 2000,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.4,
+    "STATIONID": 101,
+    "Y": 2012,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.5,
+    "STATIONID": 101,
+    "Y": 2002,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.5,
+    "STATIONID": 101,
+    "Y": 2007,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.5,
+    "STATIONID": 101,
+    "Y": 2009,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.6,
+    "STATIONID": 101,
+    "Y": 2001,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.7,
+    "STATIONID": 101,
+    "Y": 1996,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.7,
+    "STATIONID": 101,
+    "Y": 2005,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.7,
+    "STATIONID": 101,
+    "Y": 2013,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.8,
+    "STATIONID": 101,
+    "Y": 2006,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.9,
+    "STATIONID": 101,
+    "Y": 1998,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.9,
+    "STATIONID": 101,
+    "Y": 1999,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.0,
+    "STATIONID": 101,
+    "Y": 2016,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.3,
+    "STATIONID": 101,
+    "Y": 2018,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.4,
+    "STATIONID": 101,
+    "Y": 1997,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.4,
+    "STATIONID": 101,
+    "Y": 2003,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.5,
+    "STATIONID": 101,
+    "Y": 2014,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.7,
+    "STATIONID": 101,
+    "Y": 1995,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.4,
+    "STATIONID": 101,
+    "Y": 2015,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.4,
+    "STATIONID": 101,
+    "Y": -9999.0,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN0"
+  },
+  {
+    "VALUE": 3308.8,
+    "STATIONID": 102,
+    "Y": -9999.0,
+    "UNIT": "heat units",
+    "TYPE": "PHU0"
+  },
+  {
+    "VALUE": 1509.1,
+    "STATIONID": 102,
+    "Y": 1999,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2606.6,
+    "STATIONID": 102,
+    "Y": 2009,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2790.5,
+    "STATIONID": 102,
+    "Y": 2011,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2813.8,
+    "STATIONID": 102,
+    "Y": 2005,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2881.1,
+    "STATIONID": 102,
+    "Y": 2008,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2902.8,
+    "STATIONID": 102,
+    "Y": 2010,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2941.3,
+    "STATIONID": 102,
+    "Y": 2018,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2959.8,
+    "STATIONID": 102,
+    "Y": 2000,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2985.2,
+    "STATIONID": 102,
+    "Y": 2012,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3005.6,
+    "STATIONID": 102,
+    "Y": 1964,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3046.4,
+    "STATIONID": 102,
+    "Y": 2007,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3066.5,
+    "STATIONID": 102,
+    "Y": 2013,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3086.8,
+    "STATIONID": 102,
+    "Y": 1993,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3121.1,
+    "STATIONID": 102,
+    "Y": 1996,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3133.7,
+    "STATIONID": 102,
+    "Y": 1985,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3139.3,
+    "STATIONID": 102,
+    "Y": 2006,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3171.4,
+    "STATIONID": 102,
+    "Y": 1982,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3195.8,
+    "STATIONID": 102,
+    "Y": 1971,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3209.3,
+    "STATIONID": 102,
+    "Y": 1975,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3226.2,
+    "STATIONID": 102,
+    "Y": 1998,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3234.8,
+    "STATIONID": 102,
+    "Y": 1989,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3241.3,
+    "STATIONID": 102,
+    "Y": 1984,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3248.2,
+    "STATIONID": 102,
+    "Y": 1995,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3253.3,
+    "STATIONID": 102,
+    "Y": 1976,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3274.5,
+    "STATIONID": 102,
+    "Y": 2016,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3278.1,
+    "STATIONID": 102,
+    "Y": 1994,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3322.1,
+    "STATIONID": 102,
+    "Y": 1997,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3342.2,
+    "STATIONID": 102,
+    "Y": 1962,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3349.1,
+    "STATIONID": 102,
+    "Y": 2014,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3371.8,
+    "STATIONID": 102,
+    "Y": 2002,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3394.5,
+    "STATIONID": 102,
+    "Y": 1983,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3396.5,
+    "STATIONID": 102,
+    "Y": 1978,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3418.0,
+    "STATIONID": 102,
+    "Y": 1960,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3426.0,
+    "STATIONID": 102,
+    "Y": 1963,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3428.1,
+    "STATIONID": 102,
+    "Y": 1980,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3434.3,
+    "STATIONID": 102,
+    "Y": 1977,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3437.8,
+    "STATIONID": 102,
+    "Y": 2001,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3440.9,
+    "STATIONID": 102,
+    "Y": 2017,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3455.0,
+    "STATIONID": 102,
+    "Y": 1981,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3459.2,
+    "STATIONID": 102,
+    "Y": 1969,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3465.7,
+    "STATIONID": 102,
+    "Y": 1990,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3479.5,
+    "STATIONID": 102,
+    "Y": 1988,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3485.7,
+    "STATIONID": 102,
+    "Y": 1991,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3487.3,
+    "STATIONID": 102,
+    "Y": 1972,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3487.5,
+    "STATIONID": 102,
+    "Y": 1979,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3535.1,
+    "STATIONID": 102,
+    "Y": 1959,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3545.6,
+    "STATIONID": 102,
+    "Y": 1970,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3567.0,
+    "STATIONID": 102,
+    "Y": 1966,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3574.4,
+    "STATIONID": 102,
+    "Y": 1968,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3575.1,
+    "STATIONID": 102,
+    "Y": 2015,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3589.2,
+    "STATIONID": 102,
+    "Y": 1974,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3593.1,
+    "STATIONID": 102,
+    "Y": 1973,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3606.2,
+    "STATIONID": 102,
+    "Y": 1986,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3645.1,
+    "STATIONID": 102,
+    "Y": 2003,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3654.9,
+    "STATIONID": 102,
+    "Y": 1961,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3673.2,
+    "STATIONID": 102,
+    "Y": 1965,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3689.9,
+    "STATIONID": 102,
+    "Y": 1987,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3714.6,
+    "STATIONID": 102,
+    "Y": 1967,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3787.7,
+    "STATIONID": 102,
+    "Y": 2004,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3804.8,
+    "STATIONID": 102,
+    "Y": 1992,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3875.1,
+    "STATIONID": 102,
+    "Y": 1958,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": -1.5,
+    "STATIONID": 102,
+    "Y": 1997,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": -15.5,
+    "STATIONID": 102,
+    "Y": 2000,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": -3.2,
+    "STATIONID": 102,
+    "Y": 1998,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": -38.7,
+    "STATIONID": 102,
+    "Y": 1999,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 0.2,
+    "STATIONID": 102,
+    "Y": 2016,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 1.0,
+    "STATIONID": 102,
+    "Y": 1995,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 1.2,
+    "STATIONID": 102,
+    "Y": 2009,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 1.4,
+    "STATIONID": 102,
+    "Y": 2005,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 10.0,
+    "STATIONID": 102,
+    "Y": 1961,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 10.0,
+    "STATIONID": 102,
+    "Y": 1965,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 10.0,
+    "STATIONID": 102,
+    "Y": 1987,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 10.1,
+    "STATIONID": 102,
+    "Y": 1967,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 10.3,
+    "STATIONID": 102,
+    "Y": 1992,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 10.7,
+    "STATIONID": 102,
+    "Y": 2018,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 11.7,
+    "STATIONID": 102,
+    "Y": 1958,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 2.2,
+    "STATIONID": 102,
+    "Y": 2010,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 3.6,
+    "STATIONID": 102,
+    "Y": 1996,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 5.4,
+    "STATIONID": 102,
+    "Y": 2003,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.2,
+    "STATIONID": 102,
+    "Y": 2011,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.2,
+    "STATIONID": 102,
+    "Y": 2012,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.4,
+    "STATIONID": 102,
+    "Y": 2008,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.8,
+    "STATIONID": 102,
+    "Y": 2006,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.9,
+    "STATIONID": 102,
+    "Y": 1993,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.0,
+    "STATIONID": 102,
+    "Y": 2007,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.1,
+    "STATIONID": 102,
+    "Y": 1964,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.1,
+    "STATIONID": 102,
+    "Y": 2013,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.4,
+    "STATIONID": 102,
+    "Y": 1985,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.5,
+    "STATIONID": 102,
+    "Y": 1982,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.6,
+    "STATIONID": 102,
+    "Y": 1971,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.6,
+    "STATIONID": 102,
+    "Y": 1989,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.7,
+    "STATIONID": 102,
+    "Y": 1975,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.8,
+    "STATIONID": 102,
+    "Y": 1976,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.8,
+    "STATIONID": 102,
+    "Y": 1984,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.9,
+    "STATIONID": 102,
+    "Y": 1994,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.0,
+    "STATIONID": 102,
+    "Y": 1962,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.0,
+    "STATIONID": 102,
+    "Y": 2014,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.1,
+    "STATIONID": 102,
+    "Y": 1978,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.1,
+    "STATIONID": 102,
+    "Y": 1983,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.1,
+    "STATIONID": 102,
+    "Y": 2001,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.2,
+    "STATIONID": 102,
+    "Y": 1960,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.2,
+    "STATIONID": 102,
+    "Y": 1963,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.2,
+    "STATIONID": 102,
+    "Y": 1972,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.2,
+    "STATIONID": 102,
+    "Y": 1980,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.2,
+    "STATIONID": 102,
+    "Y": 1990,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.2,
+    "STATIONID": 102,
+    "Y": 2002,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.3,
+    "STATIONID": 102,
+    "Y": 1977,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.3,
+    "STATIONID": 102,
+    "Y": 1979,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.3,
+    "STATIONID": 102,
+    "Y": 2017,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.4,
+    "STATIONID": 102,
+    "Y": 1969,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.4,
+    "STATIONID": 102,
+    "Y": 1988,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.5,
+    "STATIONID": 102,
+    "Y": 1981,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.5,
+    "STATIONID": 102,
+    "Y": 1991,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.6,
+    "STATIONID": 102,
+    "Y": 1959,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.6,
+    "STATIONID": 102,
+    "Y": 1970,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.6,
+    "STATIONID": 102,
+    "Y": 1974,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.6,
+    "STATIONID": 102,
+    "Y": 2015,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.7,
+    "STATIONID": 102,
+    "Y": 1966,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.7,
+    "STATIONID": 102,
+    "Y": 1968,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.7,
+    "STATIONID": 102,
+    "Y": 1973,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.8,
+    "STATIONID": 102,
+    "Y": 2004,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.9,
+    "STATIONID": 102,
+    "Y": 1986,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.8,
+    "STATIONID": 102,
+    "Y": -9999.0,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN0"
+  },
+  {
+    "VALUE": 2915.4,
+    "STATIONID": 103,
+    "Y": -9999.0,
+    "UNIT": "heat units",
+    "TYPE": "PHU0"
+  },
+  {
+    "VALUE": 2395.2,
+    "STATIONID": 103,
+    "Y": 2008,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2463.8,
+    "STATIONID": 103,
+    "Y": 2011,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2610.1,
+    "STATIONID": 103,
+    "Y": 2005,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2641.5,
+    "STATIONID": 103,
+    "Y": 2018,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2666.5,
+    "STATIONID": 103,
+    "Y": 2012,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2719.9,
+    "STATIONID": 103,
+    "Y": 2002,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2726.0,
+    "STATIONID": 103,
+    "Y": 1999,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2742.1,
+    "STATIONID": 103,
+    "Y": 2010,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2804.7,
+    "STATIONID": 103,
+    "Y": 2013,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2812.3,
+    "STATIONID": 103,
+    "Y": 2007,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2841.6,
+    "STATIONID": 103,
+    "Y": 2009,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2873.1,
+    "STATIONID": 103,
+    "Y": 1993,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2918.1,
+    "STATIONID": 103,
+    "Y": 2006,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2925.7,
+    "STATIONID": 103,
+    "Y": 1994,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2946.3,
+    "STATIONID": 103,
+    "Y": 2000,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2991.9,
+    "STATIONID": 103,
+    "Y": 2017,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2996.8,
+    "STATIONID": 103,
+    "Y": 1996,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3051.4,
+    "STATIONID": 103,
+    "Y": 1997,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3059.0,
+    "STATIONID": 103,
+    "Y": 2016,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3065.7,
+    "STATIONID": 103,
+    "Y": 2001,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3082.3,
+    "STATIONID": 103,
+    "Y": 1998,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3112.5,
+    "STATIONID": 103,
+    "Y": 2004,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3150.9,
+    "STATIONID": 103,
+    "Y": 2003,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3164.1,
+    "STATIONID": 103,
+    "Y": 1995,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3184.5,
+    "STATIONID": 103,
+    "Y": 1992,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3268.6,
+    "STATIONID": 103,
+    "Y": 2014,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3501.2,
+    "STATIONID": 103,
+    "Y": 2015,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": -1.0,
+    "STATIONID": 103,
+    "Y": 2013,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": -2.4,
+    "STATIONID": 103,
+    "Y": 2012,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 1.0,
+    "STATIONID": 103,
+    "Y": 2008,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 1.2,
+    "STATIONID": 103,
+    "Y": 2018,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 1.6,
+    "STATIONID": 103,
+    "Y": 2005,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 2.7,
+    "STATIONID": 103,
+    "Y": 2002,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 3.6,
+    "STATIONID": 103,
+    "Y": 1999,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 4.8,
+    "STATIONID": 103,
+    "Y": 1996,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 5.4,
+    "STATIONID": 103,
+    "Y": 1993,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 5.6,
+    "STATIONID": 103,
+    "Y": 2006,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.1,
+    "STATIONID": 103,
+    "Y": 2000,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.5,
+    "STATIONID": 103,
+    "Y": 2011,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.8,
+    "STATIONID": 103,
+    "Y": 1994,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.9,
+    "STATIONID": 103,
+    "Y": 2007,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.1,
+    "STATIONID": 103,
+    "Y": 1992,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.1,
+    "STATIONID": 103,
+    "Y": 2010,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.4,
+    "STATIONID": 103,
+    "Y": 1997,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.5,
+    "STATIONID": 103,
+    "Y": 2009,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.0,
+    "STATIONID": 103,
+    "Y": 1998,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.0,
+    "STATIONID": 103,
+    "Y": 2017,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.1,
+    "STATIONID": 103,
+    "Y": 1995,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.2,
+    "STATIONID": 103,
+    "Y": 2016,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.3,
+    "STATIONID": 103,
+    "Y": 2001,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.4,
+    "STATIONID": 103,
+    "Y": 2004,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.5,
+    "STATIONID": 103,
+    "Y": 2003,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.8,
+    "STATIONID": 103,
+    "Y": 2014,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.5,
+    "STATIONID": 103,
+    "Y": 2015,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 5.7,
+    "STATIONID": 103,
+    "Y": -9999.0,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN0"
+  },
+  {
+    "VALUE": 4109.6,
+    "STATIONID": 104,
+    "Y": -9999.0,
+    "UNIT": "heat units",
+    "TYPE": "PHU0"
+  },
+  {
+    "VALUE": 10105.0,
+    "STATIONID": 104,
+    "Y": 2017,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 10933.5,
+    "STATIONID": 104,
+    "Y": 2016,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 11195.4,
+    "STATIONID": 104,
+    "Y": 2014,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 11634.4,
+    "STATIONID": 104,
+    "Y": 2015,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 152.7,
+    "STATIONID": 104,
+    "Y": 2019,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2552.9,
+    "STATIONID": 104,
+    "Y": 1972,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2680.0,
+    "STATIONID": 104,
+    "Y": 1975,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2774.2,
+    "STATIONID": 104,
+    "Y": 1993,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2942.2,
+    "STATIONID": 104,
+    "Y": 1973,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3008.5,
+    "STATIONID": 104,
+    "Y": 1978,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3012.3,
+    "STATIONID": 104,
+    "Y": 1985,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3035.1,
+    "STATIONID": 104,
+    "Y": 1974,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3042.2,
+    "STATIONID": 104,
+    "Y": 1994,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3116.6,
+    "STATIONID": 104,
+    "Y": 1979,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3117.0,
+    "STATIONID": 104,
+    "Y": 1982,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3123.7,
+    "STATIONID": 104,
+    "Y": 2008,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3144.3,
+    "STATIONID": 104,
+    "Y": 2011,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3157.7,
+    "STATIONID": 104,
+    "Y": 1984,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3159.2,
+    "STATIONID": 104,
+    "Y": 1989,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3173.5,
+    "STATIONID": 104,
+    "Y": 1976,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3233.5,
+    "STATIONID": 104,
+    "Y": 2000,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3264.2,
+    "STATIONID": 104,
+    "Y": 2009,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3305.6,
+    "STATIONID": 104,
+    "Y": 1980,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3318.6,
+    "STATIONID": 104,
+    "Y": 2012,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3320.5,
+    "STATIONID": 104,
+    "Y": 1999,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3334.2,
+    "STATIONID": 104,
+    "Y": 1977,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3379.0,
+    "STATIONID": 104,
+    "Y": 1996,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3380.4,
+    "STATIONID": 104,
+    "Y": 2007,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3380.6,
+    "STATIONID": 104,
+    "Y": 2006,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3380.7,
+    "STATIONID": 104,
+    "Y": 1981,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3382.3,
+    "STATIONID": 104,
+    "Y": 2002,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3391.8,
+    "STATIONID": 104,
+    "Y": 1988,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3393.2,
+    "STATIONID": 104,
+    "Y": 2001,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3399.9,
+    "STATIONID": 104,
+    "Y": 2005,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3400.1,
+    "STATIONID": 104,
+    "Y": 1991,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3427.2,
+    "STATIONID": 104,
+    "Y": 1983,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3447.0,
+    "STATIONID": 104,
+    "Y": 1990,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3455.0,
+    "STATIONID": 104,
+    "Y": 2010,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3508.3,
+    "STATIONID": 104,
+    "Y": 1997,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3510.6,
+    "STATIONID": 104,
+    "Y": 1998,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3519.4,
+    "STATIONID": 104,
+    "Y": 1995,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3533.7,
+    "STATIONID": 104,
+    "Y": 1986,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3561.1,
+    "STATIONID": 104,
+    "Y": 1987,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3562.4,
+    "STATIONID": 104,
+    "Y": 2004,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3651.7,
+    "STATIONID": 104,
+    "Y": 2003,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3825.9,
+    "STATIONID": 104,
+    "Y": 1992,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 9273.9,
+    "STATIONID": 104,
+    "Y": 2013,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 9661.2,
+    "STATIONID": 104,
+    "Y": 2018,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 1.6,
+    "STATIONID": 104,
+    "Y": 2019,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 10.1,
+    "STATIONID": 104,
+    "Y": 2014,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 10.2,
+    "STATIONID": 104,
+    "Y": 2013,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 10.6,
+    "STATIONID": 104,
+    "Y": 2015,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 10.6,
+    "STATIONID": 104,
+    "Y": 2018,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 4.9,
+    "STATIONID": 104,
+    "Y": 1994,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.4,
+    "STATIONID": 104,
+    "Y": 1993,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.5,
+    "STATIONID": 104,
+    "Y": 1998,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.6,
+    "STATIONID": 104,
+    "Y": 2000,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.1,
+    "STATIONID": 104,
+    "Y": 1975,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.8,
+    "STATIONID": 104,
+    "Y": 1978,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.8,
+    "STATIONID": 104,
+    "Y": 1989,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.9,
+    "STATIONID": 104,
+    "Y": 1973,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.9,
+    "STATIONID": 104,
+    "Y": 1985,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.9,
+    "STATIONID": 104,
+    "Y": 2001,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.0,
+    "STATIONID": 104,
+    "Y": 1974,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.2,
+    "STATIONID": 104,
+    "Y": 1979,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.4,
+    "STATIONID": 104,
+    "Y": 1982,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.4,
+    "STATIONID": 104,
+    "Y": 1991,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.4,
+    "STATIONID": 104,
+    "Y": 2008,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.5,
+    "STATIONID": 104,
+    "Y": 1976,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.5,
+    "STATIONID": 104,
+    "Y": 1984,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.5,
+    "STATIONID": 104,
+    "Y": 2011,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.6,
+    "STATIONID": 104,
+    "Y": 2006,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.7,
+    "STATIONID": 104,
+    "Y": 2009,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.8,
+    "STATIONID": 104,
+    "Y": 1995,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.8,
+    "STATIONID": 104,
+    "Y": 1999,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.9,
+    "STATIONID": 104,
+    "Y": 1980,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.0,
+    "STATIONID": 104,
+    "Y": 1977,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.0,
+    "STATIONID": 104,
+    "Y": 2002,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.0,
+    "STATIONID": 104,
+    "Y": 2012,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.1,
+    "STATIONID": 104,
+    "Y": 1990,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.1,
+    "STATIONID": 104,
+    "Y": 2007,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.1,
+    "STATIONID": 104,
+    "Y": 2017,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.2,
+    "STATIONID": 104,
+    "Y": 1981,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.2,
+    "STATIONID": 104,
+    "Y": 1988,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.2,
+    "STATIONID": 104,
+    "Y": 1996,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.2,
+    "STATIONID": 104,
+    "Y": 2004,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.2,
+    "STATIONID": 104,
+    "Y": 2005,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.2,
+    "STATIONID": 104,
+    "Y": 2010,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.3,
+    "STATIONID": 104,
+    "Y": 1983,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.6,
+    "STATIONID": 104,
+    "Y": 1986,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.6,
+    "STATIONID": 104,
+    "Y": 1987,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.6,
+    "STATIONID": 104,
+    "Y": 1992,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.6,
+    "STATIONID": 104,
+    "Y": 1997,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.7,
+    "STATIONID": 104,
+    "Y": 2003,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.9,
+    "STATIONID": 104,
+    "Y": 1972,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.9,
+    "STATIONID": 104,
+    "Y": 2016,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.6,
+    "STATIONID": 104,
+    "Y": -9999.0,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN0"
+  },
+  {
+    "VALUE": 2441.3,
+    "STATIONID": 105,
+    "Y": -9999.0,
+    "UNIT": "heat units",
+    "TYPE": "PHU0"
+  },
+  {
+    "VALUE": 116.3,
+    "STATIONID": 105,
+    "Y": 1994,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 181.1,
+    "STATIONID": 105,
+    "Y": 2019,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2217.4,
+    "STATIONID": 105,
+    "Y": 2011,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2372.3,
+    "STATIONID": 105,
+    "Y": 2010,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2407.1,
+    "STATIONID": 105,
+    "Y": 1999,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2501.6,
+    "STATIONID": 105,
+    "Y": 2000,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2542.3,
+    "STATIONID": 105,
+    "Y": 2012,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2549.6,
+    "STATIONID": 105,
+    "Y": 1997,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2556.4,
+    "STATIONID": 105,
+    "Y": 2008,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2582.9,
+    "STATIONID": 105,
+    "Y": 2007,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2584.7,
+    "STATIONID": 105,
+    "Y": 1998,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2586.4,
+    "STATIONID": 105,
+    "Y": 2005,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2602.2,
+    "STATIONID": 105,
+    "Y": 2002,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2623.5,
+    "STATIONID": 105,
+    "Y": 1996,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2628.0,
+    "STATIONID": 105,
+    "Y": 2001,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2648.4,
+    "STATIONID": 105,
+    "Y": 2013,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2649.4,
+    "STATIONID": 105,
+    "Y": 1995,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2657.6,
+    "STATIONID": 105,
+    "Y": 2016,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2675.8,
+    "STATIONID": 105,
+    "Y": 2009,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2676.5,
+    "STATIONID": 105,
+    "Y": 2006,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2721.7,
+    "STATIONID": 105,
+    "Y": 2017,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2757.1,
+    "STATIONID": 105,
+    "Y": 2004,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2777.2,
+    "STATIONID": 105,
+    "Y": 2003,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2837.0,
+    "STATIONID": 105,
+    "Y": 2018,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2898.7,
+    "STATIONID": 105,
+    "Y": 2014,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3121.8,
+    "STATIONID": 105,
+    "Y": 2015,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": -9.2,
+    "STATIONID": 105,
+    "Y": 1994,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 0.5,
+    "STATIONID": 105,
+    "Y": 2019,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 5.1,
+    "STATIONID": 105,
+    "Y": 2005,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 5.3,
+    "STATIONID": 105,
+    "Y": 2016,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 5.5,
+    "STATIONID": 105,
+    "Y": 1999,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 5.5,
+    "STATIONID": 105,
+    "Y": 2015,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 5.6,
+    "STATIONID": 105,
+    "Y": 2011,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 5.7,
+    "STATIONID": 105,
+    "Y": 2003,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 5.9,
+    "STATIONID": 105,
+    "Y": 2012,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.0,
+    "STATIONID": 105,
+    "Y": 2002,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.0,
+    "STATIONID": 105,
+    "Y": 2008,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.1,
+    "STATIONID": 105,
+    "Y": 1997,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.1,
+    "STATIONID": 105,
+    "Y": 2010,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.2,
+    "STATIONID": 105,
+    "Y": 1996,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.3,
+    "STATIONID": 105,
+    "Y": 2000,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.5,
+    "STATIONID": 105,
+    "Y": 1995,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.5,
+    "STATIONID": 105,
+    "Y": 2007,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.6,
+    "STATIONID": 105,
+    "Y": 2001,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.7,
+    "STATIONID": 105,
+    "Y": 1998,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.7,
+    "STATIONID": 105,
+    "Y": 2009,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.7,
+    "STATIONID": 105,
+    "Y": 2013,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.8,
+    "STATIONID": 105,
+    "Y": 2006,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.0,
+    "STATIONID": 105,
+    "Y": 2017,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.3,
+    "STATIONID": 105,
+    "Y": 2004,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.3,
+    "STATIONID": 105,
+    "Y": 2018,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.7,
+    "STATIONID": 105,
+    "Y": 2014,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 5.5,
+    "STATIONID": 105,
+    "Y": -9999.0,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN0"
+  },
+  {
+    "VALUE": 3588.5,
+    "STATIONID": 106,
+    "Y": -9999.0,
+    "UNIT": "heat units",
+    "TYPE": "PHU0"
+  },
+  {
+    "VALUE": 182.5,
+    "STATIONID": 106,
+    "Y": 2019,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2154.7,
+    "STATIONID": 106,
+    "Y": 1987,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2203.7,
+    "STATIONID": 106,
+    "Y": 1996,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2250.3,
+    "STATIONID": 106,
+    "Y": 1989,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2361.4,
+    "STATIONID": 106,
+    "Y": 2011,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2500.8,
+    "STATIONID": 106,
+    "Y": 1990,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2503.2,
+    "STATIONID": 106,
+    "Y": 2010,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2563.0,
+    "STATIONID": 106,
+    "Y": 1993,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2639.3,
+    "STATIONID": 106,
+    "Y": 2012,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2669.8,
+    "STATIONID": 106,
+    "Y": 2008,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2692.4,
+    "STATIONID": 106,
+    "Y": 2007,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2709.5,
+    "STATIONID": 106,
+    "Y": 2000,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2717.6,
+    "STATIONID": 106,
+    "Y": 1999,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2742.6,
+    "STATIONID": 106,
+    "Y": 1991,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2745.4,
+    "STATIONID": 106,
+    "Y": 1997,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2755.1,
+    "STATIONID": 106,
+    "Y": 1994,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2767.7,
+    "STATIONID": 106,
+    "Y": 2001,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2785.8,
+    "STATIONID": 106,
+    "Y": 2006,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2818.7,
+    "STATIONID": 106,
+    "Y": 2009,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2852.0,
+    "STATIONID": 106,
+    "Y": 1988,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2869.9,
+    "STATIONID": 106,
+    "Y": 1998,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2883.8,
+    "STATIONID": 106,
+    "Y": 2005,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2958.0,
+    "STATIONID": 106,
+    "Y": 2002,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2978.9,
+    "STATIONID": 106,
+    "Y": 1995,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3001.6,
+    "STATIONID": 106,
+    "Y": 2004,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3097.5,
+    "STATIONID": 106,
+    "Y": 2003,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3307.6,
+    "STATIONID": 106,
+    "Y": 1992,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 4053.8,
+    "STATIONID": 106,
+    "Y": 2013,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 7740.2,
+    "STATIONID": 106,
+    "Y": 2018,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 8354.8,
+    "STATIONID": 106,
+    "Y": 2016,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 8484.9,
+    "STATIONID": 106,
+    "Y": 2017,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 9214.3,
+    "STATIONID": 106,
+    "Y": 2014,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 9859.8,
+    "STATIONID": 106,
+    "Y": 2015,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": -2.8,
+    "STATIONID": 106,
+    "Y": 1988,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": -5.2,
+    "STATIONID": 106,
+    "Y": 1996,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": -5.5,
+    "STATIONID": 106,
+    "Y": 1989,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 0.4,
+    "STATIONID": 106,
+    "Y": 2019,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 2.1,
+    "STATIONID": 106,
+    "Y": 1990,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 4.0,
+    "STATIONID": 106,
+    "Y": 1993,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 4.8,
+    "STATIONID": 106,
+    "Y": 2001,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 5.1,
+    "STATIONID": 106,
+    "Y": 1994,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 5.7,
+    "STATIONID": 106,
+    "Y": 1999,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.0,
+    "STATIONID": 106,
+    "Y": 2010,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.1,
+    "STATIONID": 106,
+    "Y": 2000,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.1,
+    "STATIONID": 106,
+    "Y": 2011,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.2,
+    "STATIONID": 106,
+    "Y": 1991,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.3,
+    "STATIONID": 106,
+    "Y": 2008,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.3,
+    "STATIONID": 106,
+    "Y": 2013,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.4,
+    "STATIONID": 106,
+    "Y": 1992,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.7,
+    "STATIONID": 106,
+    "Y": 2012,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.7,
+    "STATIONID": 106,
+    "Y": 2016,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.9,
+    "STATIONID": 106,
+    "Y": 1997,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.9,
+    "STATIONID": 106,
+    "Y": 2007,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.2,
+    "STATIONID": 106,
+    "Y": 1995,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.2,
+    "STATIONID": 106,
+    "Y": 2006,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.2,
+    "STATIONID": 106,
+    "Y": 2009,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.3,
+    "STATIONID": 106,
+    "Y": 1998,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.3,
+    "STATIONID": 106,
+    "Y": 2017,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.6,
+    "STATIONID": 106,
+    "Y": 2005,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.8,
+    "STATIONID": 106,
+    "Y": 2002,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.0,
+    "STATIONID": 106,
+    "Y": 2003,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.0,
+    "STATIONID": 106,
+    "Y": 2004,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.1,
+    "STATIONID": 106,
+    "Y": 2018,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.2,
+    "STATIONID": 106,
+    "Y": 2014,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.2,
+    "STATIONID": 106,
+    "Y": 2015,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.0,
+    "STATIONID": 106,
+    "Y": 1987,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 5.5,
+    "STATIONID": 106,
+    "Y": -9999.0,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN0"
+  },
+  {
+    "VALUE": 2097.4,
+    "STATIONID": 107,
+    "Y": -9999.0,
+    "UNIT": "heat units",
+    "TYPE": "PHU0"
+  },
+  {
+    "VALUE": 1229.2,
+    "STATIONID": 107,
+    "Y": 2017,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 154.4,
+    "STATIONID": 107,
+    "Y": 2009,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 176.0,
+    "STATIONID": 107,
+    "Y": 2019,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2225.5,
+    "STATIONID": 107,
+    "Y": 2011,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2356.6,
+    "STATIONID": 107,
+    "Y": 2010,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2486.9,
+    "STATIONID": 107,
+    "Y": 2012,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2646.7,
+    "STATIONID": 107,
+    "Y": 2016,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2727.8,
+    "STATIONID": 107,
+    "Y": 2013,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 2853.8,
+    "STATIONID": 107,
+    "Y": 2018,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3000.3,
+    "STATIONID": 107,
+    "Y": 2014,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 3214.7,
+    "STATIONID": 107,
+    "Y": 2015,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": -31.0,
+    "STATIONID": 107,
+    "Y": 2017,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 0.4,
+    "STATIONID": 107,
+    "Y": 2019,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 0.9,
+    "STATIONID": 107,
+    "Y": 2009,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 3.9,
+    "STATIONID": 107,
+    "Y": 2016,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 4.4,
+    "STATIONID": 107,
+    "Y": 2015,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 4.6,
+    "STATIONID": 107,
+    "Y": 2012,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 5.6,
+    "STATIONID": 107,
+    "Y": 2011,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.0,
+    "STATIONID": 107,
+    "Y": 2010,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.7,
+    "STATIONID": 107,
+    "Y": 2013,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.4,
+    "STATIONID": 107,
+    "Y": 2018,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.9,
+    "STATIONID": 107,
+    "Y": 2014,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 1.5,
+    "STATIONID": 107,
+    "Y": -9999.0,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN0"
+  },
+  {
+    "VALUE": 8822.0,
+    "STATIONID": 108,
+    "Y": -9999.0,
+    "UNIT": "heat units",
+    "TYPE": "PHU0"
+  },
+  {
+    "VALUE": 18900.4,
+    "STATIONID": 108,
+    "Y": 2011,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 19755.1,
+    "STATIONID": 108,
+    "Y": 2012,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 234.7,
+    "STATIONID": 108,
+    "Y": 2019,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 25139.2,
+    "STATIONID": 108,
+    "Y": 2007,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 566.8,
+    "STATIONID": 108,
+    "Y": 2006,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 5824.1,
+    "STATIONID": 108,
+    "Y": 2010,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 6187.1,
+    "STATIONID": 108,
+    "Y": 2008,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 6205.9,
+    "STATIONID": 108,
+    "Y": 2018,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 6360.0,
+    "STATIONID": 108,
+    "Y": 2009,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 6395.1,
+    "STATIONID": 108,
+    "Y": 2013,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 6567.5,
+    "STATIONID": 108,
+    "Y": 2017,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 6643.8,
+    "STATIONID": 108,
+    "Y": 2016,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 7146.4,
+    "STATIONID": 108,
+    "Y": 2014,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 7582.3,
+    "STATIONID": 108,
+    "Y": 2015,
+    "UNIT": "heat units",
+    "TYPE": "PHUTOT"
+  },
+  {
+    "VALUE": 1.9,
+    "STATIONID": 108,
+    "Y": 2019,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 10.3,
+    "STATIONID": 108,
+    "Y": 2015,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 2.3,
+    "STATIONID": 108,
+    "Y": 2006,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 6.4,
+    "STATIONID": 108,
+    "Y": 2008,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.4,
+    "STATIONID": 108,
+    "Y": 2012,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.8,
+    "STATIONID": 108,
+    "Y": 2007,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.8,
+    "STATIONID": 108,
+    "Y": 2010,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.4,
+    "STATIONID": 108,
+    "Y": 2009,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.5,
+    "STATIONID": 108,
+    "Y": 2013,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.8,
+    "STATIONID": 108,
+    "Y": 2017,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 8.9,
+    "STATIONID": 108,
+    "Y": 2016,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.5,
+    "STATIONID": 108,
+    "Y": 2011,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.6,
+    "STATIONID": 108,
+    "Y": 2018,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 9.7,
+    "STATIONID": 108,
+    "Y": 2014,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN"
+  },
+  {
+    "VALUE": 7.7,
+    "STATIONID": 108,
+    "Y": -9999.0,
+    "UNIT": "deg C",
+    "TYPE": "TMEAN0"
+  }
+]

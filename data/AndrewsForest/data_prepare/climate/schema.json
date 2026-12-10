@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "omitted_fields": [
+    "_id"
+  ],
+  "datetime_encoding": "ISO 8601 without timezone suffix, to preserve naive BSON datetime fields. UTCDATETIME means UTC; LOCALDATETIME means fixed PST UTC-08:00.",
+  "double_encoding": "CSV float text uses Python repr for exact binary64 round trip; JSON numbers use Python json encoder without rounding.",
+  "collections": {
+    "DATA_VALUES": {
+      "file": "climate/DATA_VALUES.csv",
+      "format": "csv",
+      "rows": 666100,
+      "fields": {
+        "TYPE": "string",
+        "STATIONID": "int32",
+        "UTCDATETIME": "datetime",
+        "LOCALDATETIME": "datetime",
+        "VALUE": "double",
+        "UTCOFFSET": "int32",
+        "TIMESTEP": "int32"
+      },
+      "date_columns": [
+        "UTCDATETIME",
+        "LOCALDATETIME"
+      ],
+      "unique_key": [
+        "TYPE",
+        "STATIONID",
+        "TIMESTEP",
+        "UTCDATETIME"
+      ]
+    },
+    "SITES": {
+      "file": "climate/SITES.json",
+      "format": "json",
+      "rows": 33,
+      "fields": {
+        "STATIONID": "int32",
+        "NAME": "string",
+        "LOCALX": "double",
+        "LOCALY": "double",
+        "LON": "double",
+        "LAT": "double",
+        "ELEVATION": "double",
+        "ISOUTLET": [
+          "double",
+          "int32"
+        ],
+        "TYPE": "string",
+        "MODE": "string",
+        "UNIT": "string",
+        "SUBBASINID": "int32"
+      },
+      "date_columns": []
+    },
+    "ANNUAL_STATS": {
+      "file": "climate/ANNUAL_STATS.json",
+      "format": "json",
+      "rows": 506,
+      "fields": {
+        "VALUE": "double",
+        "STATIONID": "int32",
+        "Y": [
+          "double",
+          "int32"
+        ],
+        "UNIT": "string",
+        "TYPE": "string"
+      },
+      "date_columns": []
+    },
+    "VARIABLES": {
+      "file": "climate/VARIABLES.json",
+      "format": "json",
+      "rows": 4,
+      "fields": {
+        "TYPE": "string",
+        "UNIT": "string"
+      },
+      "date_columns": []
+    }
+  }
+}

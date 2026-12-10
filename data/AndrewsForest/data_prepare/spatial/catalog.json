@@ -1,0 +1,1782 @@
+[
+  {
+    "filename": "0_SOILLAYERS",
+    "path": "spatial/raster/SOILLAYERS.tif",
+    "encoding": "geotiff",
+    "dtype": "<f8",
+    "shape": [
+      68406,
+      1
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 1,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "DOUBLE",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "b6c1e9c6a672e7aff8316f9f765dfb90d9943a177d1e74974f06868246e27459",
+    "raw_bytes": 547248
+  },
+  {
+    "filename": "0_SOILDEPTH",
+    "path": "spatial/raster/SOILDEPTH.tif",
+    "encoding": "geotiff",
+    "dtype": "<f8",
+    "shape": [
+      68406,
+      9
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 9,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "DOUBLE",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "c5164d7d204010b40368da8061d5728f679cbc8d888de4e69d58806fe2399b22",
+    "raw_bytes": 4925232
+  },
+  {
+    "filename": "0_SOILTHICK",
+    "path": "spatial/raster/SOILTHICK.tif",
+    "encoding": "geotiff",
+    "dtype": "<f8",
+    "shape": [
+      68406,
+      9
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 9,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "DOUBLE",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "48b355173fcacec4c02c2087de2b850eb37e30bcf3b0a3732ae1e474b01b8b0b",
+    "raw_bytes": 4925232
+  },
+  {
+    "filename": "0_CLAY",
+    "path": "spatial/raster/CLAY.tif",
+    "encoding": "geotiff",
+    "dtype": "<f8",
+    "shape": [
+      68406,
+      9
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 9,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "DOUBLE",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "68f68b0b52354808c4f1cf18c160ec7ea95fb1229bc9e00b67aeb98e90af5a6b",
+    "raw_bytes": 4925232
+  },
+  {
+    "filename": "0_SILT",
+    "path": "spatial/raster/SILT.tif",
+    "encoding": "geotiff",
+    "dtype": "<f8",
+    "shape": [
+      68406,
+      9
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 9,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "DOUBLE",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "d44d176ac831a5e70b3338002934d92d345cb14962ddf5caf28e5d228dfb6af3",
+    "raw_bytes": 4925232
+  },
+  {
+    "filename": "0_SAND",
+    "path": "spatial/raster/SAND.tif",
+    "encoding": "geotiff",
+    "dtype": "<f8",
+    "shape": [
+      68406,
+      9
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 9,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "DOUBLE",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "14e7e5c6fe46fb893ac7c5344fb11444932ed0102d6a65701d462e31c6e4f357",
+    "raw_bytes": 4925232
+  },
+  {
+    "filename": "0_CONDUCTIVITY",
+    "path": "spatial/raster/CONDUCTIVITY.tif",
+    "encoding": "geotiff",
+    "dtype": "<f8",
+    "shape": [
+      68406,
+      9
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 9,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "DOUBLE",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "1b30ba3a57b5d8f019f91d1ac32d8e0deb7bf67736aedeb4a4d0ea863e37a537",
+    "raw_bytes": 4925232
+  },
+  {
+    "filename": "0_WILTINGPOINT",
+    "path": "spatial/raster/WILTINGPOINT.tif",
+    "encoding": "geotiff",
+    "dtype": "<f8",
+    "shape": [
+      68406,
+      9
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 9,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "DOUBLE",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "44b2be4ff893fb7258f1357a5d2bdb886890d4d3e842ee86eb6a80c2f92dce4d",
+    "raw_bytes": 4925232
+  },
+  {
+    "filename": "0_SOL_WPMM",
+    "path": "spatial/raster/SOL_WPMM.tif",
+    "encoding": "geotiff",
+    "dtype": "<f8",
+    "shape": [
+      68406,
+      9
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 9,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "DOUBLE",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "c0f1b51951ac524395298245b87b517bddbf54b6dccf38acf3d65c6f981b6a2b",
+    "raw_bytes": 4925232
+  },
+  {
+    "filename": "0_SOL_AWC",
+    "path": "spatial/raster/SOL_AWC.tif",
+    "encoding": "geotiff",
+    "dtype": "<f8",
+    "shape": [
+      68406,
+      9
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 9,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "DOUBLE",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "efcee916456d988f83d9fcae2097d84040c71c173a8149f230ff07d7692b638b",
+    "raw_bytes": 4925232
+  },
+  {
+    "filename": "0_SOL_SUMAWC",
+    "path": "spatial/raster/SOL_SUMAWC.tif",
+    "encoding": "geotiff",
+    "dtype": "<f8",
+    "shape": [
+      68406,
+      1
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 1,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "DOUBLE",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "06563619cc778eee3911cc52fad21501e1db78a2999c202125f115849ac5cdee",
+    "raw_bytes": 547248
+  },
+  {
+    "filename": "0_POROSITY",
+    "path": "spatial/raster/POROSITY.tif",
+    "encoding": "geotiff",
+    "dtype": "<f8",
+    "shape": [
+      68406,
+      9
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 9,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "DOUBLE",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "977683cfa920d762b3dab70334c220c6b317ad7f5b2a3b2f3d1fceae000a3037",
+    "raw_bytes": 4925232
+  },
+  {
+    "filename": "0_POREINDEX",
+    "path": "spatial/raster/POREINDEX.tif",
+    "encoding": "geotiff",
+    "dtype": "<f8",
+    "shape": [
+      68406,
+      9
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 9,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "DOUBLE",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "ea4a05e84c93b38dd8e4e1d1e8b5d3c6e1dcdbae097ac06c3daabcf24487b940",
+    "raw_bytes": 4925232
+  },
+  {
+    "filename": "0_SOL_UL",
+    "path": "spatial/raster/SOL_UL.tif",
+    "encoding": "geotiff",
+    "dtype": "<f8",
+    "shape": [
+      68406,
+      9
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 9,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "DOUBLE",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "98294195beb1e0572854d810ba31403369ce948b0bf4426530d8919f2476fbd6",
+    "raw_bytes": 4925232
+  },
+  {
+    "filename": "0_SOL_SUMUL",
+    "path": "spatial/raster/SOL_SUMUL.tif",
+    "encoding": "geotiff",
+    "dtype": "<f8",
+    "shape": [
+      68406,
+      1
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 1,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "DOUBLE",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "0fc6a2ab41f9932f5946bae142c0635d8c13191d5cde19296b458e5bd47f4b4b",
+    "raw_bytes": 547248
+  },
+  {
+    "filename": "0_MANNING",
+    "path": "spatial/raster/MANNING.tif",
+    "encoding": "geotiff",
+    "dtype": "<f8",
+    "shape": [
+      68406,
+      1
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 1,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "DOUBLE",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "349d911d2509bccc20cf479ef0608b8e969174534e325e96b84bfbeac0e51bee",
+    "raw_bytes": 547248
+  },
+  {
+    "filename": "0_INTERC_MAX",
+    "path": "spatial/raster/INTERC_MAX.tif",
+    "encoding": "geotiff",
+    "dtype": "<f8",
+    "shape": [
+      68406,
+      1
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 1,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "DOUBLE",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "d38b10116cb0efb4ad483f5a06d6b78632791d48ff021122a8a39d9c46126a96",
+    "raw_bytes": 547248
+  },
+  {
+    "filename": "0_INTERC_MIN",
+    "path": "spatial/raster/INTERC_MIN.tif",
+    "encoding": "geotiff",
+    "dtype": "<f8",
+    "shape": [
+      68406,
+      1
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 1,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "DOUBLE",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "e6792c4d9658e9698810f31c9473d25fccc259229fa12e8647d2cd6757420783",
+    "raw_bytes": 547248
+  },
+  {
+    "filename": "0_STREAM_LINK",
+    "path": "spatial/raster/STREAM_LINK.tif",
+    "encoding": "geotiff",
+    "dtype": "<i4",
+    "shape": [
+      68406,
+      1
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 1,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "INT32",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "22ee4740abd0abf386c680357e12affb9d5b5750769d402607e21faa80574a04",
+    "raw_bytes": 273624
+  },
+  {
+    "filename": "0_DEM",
+    "path": "spatial/raster/DEM.tif",
+    "encoding": "geotiff",
+    "dtype": "<f4",
+    "shape": [
+      68406,
+      1
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 1,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "FLOAT",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "c6770922a12b6248760f6966e3f16aa62d410dd80210938551bf87b393427183",
+    "raw_bytes": 273624
+  },
+  {
+    "filename": "0_SUBBASIN",
+    "path": "spatial/raster/SUBBASIN.tif",
+    "encoding": "geotiff",
+    "dtype": "<i4",
+    "shape": [
+      68406,
+      1
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 1,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "INT32",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "26bab8a81ff8131404beeae20b14d1a8bc98d50651f1e7d039abe9c5db5083b1",
+    "raw_bytes": 273624
+  },
+  {
+    "filename": "0_FLOW_DIR",
+    "path": "spatial/raster/FLOW_DIR.tif",
+    "encoding": "geotiff",
+    "dtype": "<i4",
+    "shape": [
+      68406,
+      1
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 1,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "INT32",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "bc5abeb390c57d97ee4ba80da6088c80bc691ca2516e0de17473150318236668",
+    "raw_bytes": 273624
+  },
+  {
+    "filename": "0_FLOW_DIR_DINF",
+    "path": "spatial/raster/FLOW_DIR_DINF.tif",
+    "encoding": "geotiff",
+    "dtype": "<i4",
+    "shape": [
+      68406,
+      1
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 1,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "INT32",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "a69f0430f8b501673e34d7068b4c472edcf5c00f09d74db20472f734bed93779",
+    "raw_bytes": 273624
+  },
+  {
+    "filename": "0_SLOPE",
+    "path": "spatial/raster/SLOPE.tif",
+    "encoding": "geotiff",
+    "dtype": "<f4",
+    "shape": [
+      68406,
+      1
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 1,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "FLOAT",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "02b1efc26937c7d9b3dd008cd765009e7462f069f58dc6414db4c86687cab814",
+    "raw_bytes": 273624
+  },
+  {
+    "filename": "0_WEIGHT_DINF",
+    "path": "spatial/raster/WEIGHT_DINF.tif",
+    "encoding": "geotiff",
+    "dtype": "<f4",
+    "shape": [
+      68406,
+      1
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 1,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "FLOAT",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "45f8d8abbf798a11aa2fe418a547f55e57d0b169beef8630b407571c2a920c23",
+    "raw_bytes": 273624
+  },
+  {
+    "filename": "0_STREAM_ORDER",
+    "path": "spatial/raster/STREAM_ORDER.tif",
+    "encoding": "geotiff",
+    "dtype": "<i4",
+    "shape": [
+      68406,
+      1
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 1,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "INT32",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "5aa508e0ed07dde3cc0cf62a71cb4b089720e64fa1d38587ae3dbd41b35c4b0b",
+    "raw_bytes": 273624
+  },
+  {
+    "filename": "0_DIST2STREAM",
+    "path": "spatial/raster/DIST2STREAM.tif",
+    "encoding": "geotiff",
+    "dtype": "<f4",
+    "shape": [
+      68406,
+      1
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 1,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "FLOAT",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "f5dbac90849370127cd3574541bfa5bc271e33b51e3be0dcc9b774efbf67f12f",
+    "raw_bytes": 273624
+  },
+  {
+    "filename": "0_CELLLAT",
+    "path": "spatial/raster/CELLLAT.tif",
+    "encoding": "geotiff",
+    "dtype": "<f4",
+    "shape": [
+      68406,
+      1
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 1,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "FLOAT",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "7ded37d026c48518edf93929be37fcfcd45e713b1478729120b2d37e39385e23",
+    "raw_bytes": 273624
+  },
+  {
+    "filename": "0_CH_DEPTH",
+    "path": "spatial/raster/CH_DEPTH.tif",
+    "encoding": "geotiff",
+    "dtype": "<f4",
+    "shape": [
+      68406,
+      1
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 1,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "FLOAT",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "8fc0a6b8cf97322bcbb36e4f165b9dd2b13f796f6e0a67afd0cb81b9861f3ecd",
+    "raw_bytes": 273624
+  },
+  {
+    "filename": "0_FLOW_FRACTION_MFDMD",
+    "path": "spatial/raster/FLOW_FRACTION_MFDMD.tif",
+    "encoding": "geotiff",
+    "dtype": "<f4",
+    "shape": [
+      68406,
+      8
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 8,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "FLOAT",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "d9aebc02d827ddb710ded152992a62d18633d2fd7112b5feadc688a2887376f9",
+    "raw_bytes": 2188992
+  },
+  {
+    "filename": "0_FLOW_DIR_MFDMD",
+    "path": "spatial/raster/FLOW_DIR_MFDMD.tif",
+    "encoding": "geotiff",
+    "dtype": "<i4",
+    "shape": [
+      68406,
+      1
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 1,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "INT32",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "4f485d59eae9eed1c23a06451441ca0afc7ddbe54f6c7774574a30d974ed99b0",
+    "raw_bytes": 273624
+  },
+  {
+    "filename": "0_CH_WIDTH",
+    "path": "spatial/raster/CH_WIDTH.tif",
+    "encoding": "geotiff",
+    "dtype": "<f4",
+    "shape": [
+      68406,
+      1
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 1,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "FLOAT",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "ed771648376af3c1ddddd9d85b68f0b177573aadc6a84c099723a114801d6187",
+    "raw_bytes": 273624
+  },
+  {
+    "filename": "0_DEPRESSION",
+    "path": "spatial/raster/DEPRESSION.tif",
+    "encoding": "geotiff",
+    "dtype": "<f4",
+    "shape": [
+      68406,
+      1
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 1,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "FLOAT",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "7eb172ead9de02fba977a934346b4f7cff382899dff8b10b2d7fe047d0f86a23",
+    "raw_bytes": 273624
+  },
+  {
+    "filename": "0_MOIST_IN",
+    "path": "spatial/raster/MOIST_IN.tif",
+    "encoding": "geotiff",
+    "dtype": "<f4",
+    "shape": [
+      68406,
+      1
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 1,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "FLOAT",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "622f32c4596ca5416d779ce5a9756307b1c0ff22494681fff47a8c4da7ddf4b8",
+    "raw_bytes": 273624
+  },
+  {
+    "filename": "0_SOILTYPE",
+    "path": "spatial/raster/SOILTYPE.tif",
+    "encoding": "geotiff",
+    "dtype": "<i4",
+    "shape": [
+      68406,
+      1
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 1,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "INT32",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "d4f58281cac1d3c48f086e4c40dcf8664f128808773cd92d28be4c45cabb3ac1",
+    "raw_bytes": 273624
+  },
+  {
+    "filename": "0_DELTA_S",
+    "path": "spatial/raster/DELTA_S.tif",
+    "encoding": "geotiff",
+    "dtype": "<f4",
+    "shape": [
+      68406,
+      1
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 1,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "FLOAT",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "b2b850673723f93c84ccb9e39317af495780de487ee95301ea5187ebf223e759",
+    "raw_bytes": 273624
+  },
+  {
+    "filename": "0_LANDUSE",
+    "path": "spatial/raster/LANDUSE.tif",
+    "encoding": "geotiff",
+    "dtype": "<i4",
+    "shape": [
+      68406,
+      1
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 1,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "INT32",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "297536da5343e70ee39879df9dcc8ed7b9205ec0ef007b8d9a066d36723ca098",
+    "raw_bytes": 273624
+  },
+  {
+    "filename": "0_SUBBASIN",
+    "path": "spatial/raster/SUBBASIN_full_grid.tif",
+    "encoding": "geotiff",
+    "dtype": "<i4",
+    "shape": [
+      122767,
+      1
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 122767,
+      "LAYERS": 1,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "INT32",
+      "INCLUDE_NODATA": "TRUE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "bfa2a8de15b8fa36bb7a7cc404332b78244ab676fbfb114494b37d41a263dcfa",
+    "raw_bytes": 491068
+  },
+  {
+    "filename": "0_FLOWOUT_INDEX_D8",
+    "path": "spatial/arrays/FLOWOUT_INDEX_D8.csv",
+    "encoding": "flat_csv",
+    "dtype": "<i4",
+    "shape": [
+      136812
+    ],
+    "metadata": {
+      "SUBBASIN": 0,
+      "TYPE": "0_FLOWOUT_INDEX_D8",
+      "ID": "0_FLOWOUT_INDEX_D8",
+      "DESCRIPTION": "0_FLOWOUT_INDEX_D8",
+      "CELLSNUM": 136812,
+      "INCLUDE_NODATA": "FALSE",
+      "DATATYPE": "INT32",
+      "DATATYPE_OUT": "INT32"
+    },
+    "raw_sha256": "8d9cd6d203f707302d4847584f688eeaf8b43ee0b0d49e9c90eba571ffecabaa",
+    "raw_bytes": 547248
+  },
+  {
+    "filename": "0_FLOWOUT_FRACTION_D8",
+    "path": "spatial/arrays/FLOWOUT_FRACTION_D8.csv",
+    "encoding": "flat_csv",
+    "dtype": "<f4",
+    "shape": [
+      136812
+    ],
+    "metadata": {
+      "SUBBASIN": 0,
+      "TYPE": "0_FLOWOUT_FRACTION_D8",
+      "ID": "0_FLOWOUT_FRACTION_D8",
+      "DESCRIPTION": "0_FLOWOUT_FRACTION_D8",
+      "CELLSNUM": 136812,
+      "INCLUDE_NODATA": "FALSE",
+      "DATATYPE": "FLOAT",
+      "DATATYPE_OUT": "FLOAT"
+    },
+    "raw_sha256": "5bae9483fed700fb522b76f13250798f3f072eedc71b2676156ca6e76d44207c",
+    "raw_bytes": 547248
+  },
+  {
+    "filename": "0_FLOWOUT_DIRADJ_D8",
+    "path": "spatial/arrays/FLOWOUT_DIRADJ_D8.csv",
+    "encoding": "flat_csv",
+    "dtype": "<i4",
+    "shape": [
+      136812
+    ],
+    "metadata": {
+      "SUBBASIN": 0,
+      "TYPE": "0_FLOWOUT_DIRADJ_D8",
+      "ID": "0_FLOWOUT_DIRADJ_D8",
+      "DESCRIPTION": "0_FLOWOUT_DIRADJ_D8",
+      "CELLSNUM": 136812,
+      "INCLUDE_NODATA": "FALSE",
+      "DATATYPE": "INT32",
+      "DATATYPE_OUT": "INT32"
+    },
+    "raw_sha256": "676e1df88b1cd9e2fa3a5cc54da53b0a17a24f500750d5360407499c845280e9",
+    "raw_bytes": 547248
+  },
+  {
+    "filename": "0_FLOWIN_INDEX_D8",
+    "path": "spatial/arrays/FLOWIN_INDEX_D8.csv",
+    "encoding": "flat_csv",
+    "dtype": "<i4",
+    "shape": [
+      136812
+    ],
+    "metadata": {
+      "SUBBASIN": 0,
+      "TYPE": "0_FLOWIN_INDEX_D8",
+      "ID": "0_FLOWIN_INDEX_D8",
+      "DESCRIPTION": "0_FLOWIN_INDEX_D8",
+      "CELLSNUM": 136812,
+      "INCLUDE_NODATA": "FALSE",
+      "DATATYPE": "INT32",
+      "DATATYPE_OUT": "INT32"
+    },
+    "raw_sha256": "6e771b4ca2ea13a43385ac6fcd5815f40955ace819b06e09f06252dcf85b044b",
+    "raw_bytes": 547248
+  },
+  {
+    "filename": "0_FLOWIN_FRACTION_D8",
+    "path": "spatial/arrays/FLOWIN_FRACTION_D8.csv",
+    "encoding": "flat_csv",
+    "dtype": "<f4",
+    "shape": [
+      136812
+    ],
+    "metadata": {
+      "SUBBASIN": 0,
+      "TYPE": "0_FLOWIN_FRACTION_D8",
+      "ID": "0_FLOWIN_FRACTION_D8",
+      "DESCRIPTION": "0_FLOWIN_FRACTION_D8",
+      "CELLSNUM": 136812,
+      "INCLUDE_NODATA": "FALSE",
+      "DATATYPE": "FLOAT",
+      "DATATYPE_OUT": "FLOAT"
+    },
+    "raw_sha256": "2ae463e27c190e0741544aacd656cd24a05f20432c8d76372ec39b49f3d5c95c",
+    "raw_bytes": 547248
+  },
+  {
+    "filename": "0_FLOWIN_DIRADJ_D8",
+    "path": "spatial/arrays/FLOWIN_DIRADJ_D8.csv",
+    "encoding": "flat_csv",
+    "dtype": "<i4",
+    "shape": [
+      136812
+    ],
+    "metadata": {
+      "SUBBASIN": 0,
+      "TYPE": "0_FLOWIN_DIRADJ_D8",
+      "ID": "0_FLOWIN_DIRADJ_D8",
+      "DESCRIPTION": "0_FLOWIN_DIRADJ_D8",
+      "CELLSNUM": 136812,
+      "INCLUDE_NODATA": "FALSE",
+      "DATATYPE": "INT32",
+      "DATATYPE_OUT": "INT32"
+    },
+    "raw_sha256": "7b2276ab7f3a4860ec9e0f8e1fcbd900744d033a9f9140d1b997ec951bff0733",
+    "raw_bytes": 547248
+  },
+  {
+    "filename": "0_ROUTING_LAYERS_UPDOWN_D8",
+    "path": "spatial/arrays/ROUTING_LAYERS_UPDOWN_D8.csv",
+    "encoding": "flat_csv",
+    "dtype": "<i4",
+    "shape": [
+      68906
+    ],
+    "metadata": {
+      "SUBBASIN": 0,
+      "TYPE": "0_ROUTING_LAYERS_UPDOWN_D8",
+      "ID": "0_ROUTING_LAYERS_UPDOWN_D8",
+      "DESCRIPTION": "0_ROUTING_LAYERS_UPDOWN_D8",
+      "CELLSNUM": 68906,
+      "INCLUDE_NODATA": "FALSE",
+      "DATATYPE": "INT32",
+      "DATATYPE_OUT": "INT32"
+    },
+    "raw_sha256": "7d8b14f524f43284389a74784035f8f2e06f6d11325c4c9e178e517185e89aa2",
+    "raw_bytes": 275624
+  },
+  {
+    "filename": "0_ROUTING_LAYERS_DOWNUP_D8",
+    "path": "spatial/arrays/ROUTING_LAYERS_DOWNUP_D8.csv",
+    "encoding": "flat_csv",
+    "dtype": "<i4",
+    "shape": [
+      68906
+    ],
+    "metadata": {
+      "SUBBASIN": 0,
+      "TYPE": "0_ROUTING_LAYERS_DOWNUP_D8",
+      "ID": "0_ROUTING_LAYERS_DOWNUP_D8",
+      "DESCRIPTION": "0_ROUTING_LAYERS_DOWNUP_D8",
+      "CELLSNUM": 68906,
+      "INCLUDE_NODATA": "FALSE",
+      "DATATYPE": "INT32",
+      "DATATYPE_OUT": "INT32"
+    },
+    "raw_sha256": "fa97c43d168a021f47fe2f5446284f22b3af1bb374f7c1105c782a323a4a71de",
+    "raw_bytes": 275624
+  },
+  {
+    "filename": "0_ROUTING_LAYERS_EVEN_D8",
+    "path": "spatial/arrays/ROUTING_LAYERS_EVEN_D8.csv",
+    "encoding": "flat_csv",
+    "dtype": "<i4",
+    "shape": [
+      68906
+    ],
+    "metadata": {
+      "SUBBASIN": 0,
+      "TYPE": "0_ROUTING_LAYERS_EVEN_D8",
+      "ID": "0_ROUTING_LAYERS_EVEN_D8",
+      "DESCRIPTION": "0_ROUTING_LAYERS_EVEN_D8",
+      "CELLSNUM": 68906,
+      "INCLUDE_NODATA": "FALSE",
+      "DATATYPE": "INT32",
+      "DATATYPE_OUT": "INT32"
+    },
+    "raw_sha256": "17efef6c6b1cbcee36c214f7356476168ab0814d33c5ae6e5692ad933695d517",
+    "raw_bytes": 275624
+  },
+  {
+    "filename": "0_FLOWOUT_INDEX_DINF",
+    "path": "spatial/arrays/FLOWOUT_INDEX_DINF.csv",
+    "encoding": "flat_csv",
+    "dtype": "<i4",
+    "shape": [
+      185875
+    ],
+    "metadata": {
+      "SUBBASIN": 0,
+      "TYPE": "0_FLOWOUT_INDEX_DINF",
+      "ID": "0_FLOWOUT_INDEX_DINF",
+      "DESCRIPTION": "0_FLOWOUT_INDEX_DINF",
+      "CELLSNUM": 185875,
+      "INCLUDE_NODATA": "FALSE",
+      "DATATYPE": "INT32",
+      "DATATYPE_OUT": "INT32"
+    },
+    "raw_sha256": "dfdf3dfd31f6cff8c047538f52f7705627331488cd7ecad9de30c002e0ae87e3",
+    "raw_bytes": 743500
+  },
+  {
+    "filename": "0_FLOWOUT_FRACTION_DINF",
+    "path": "spatial/arrays/FLOWOUT_FRACTION_DINF.csv",
+    "encoding": "flat_csv",
+    "dtype": "<f4",
+    "shape": [
+      185875
+    ],
+    "metadata": {
+      "SUBBASIN": 0,
+      "TYPE": "0_FLOWOUT_FRACTION_DINF",
+      "ID": "0_FLOWOUT_FRACTION_DINF",
+      "DESCRIPTION": "0_FLOWOUT_FRACTION_DINF",
+      "CELLSNUM": 185875,
+      "INCLUDE_NODATA": "FALSE",
+      "DATATYPE": "FLOAT",
+      "DATATYPE_OUT": "FLOAT"
+    },
+    "raw_sha256": "094468fd66cc02999c3af6d992aff792e7406f4b98a17c8330af6f6614245e6a",
+    "raw_bytes": 743500
+  },
+  {
+    "filename": "0_FLOWOUT_DIRADJ_DINF",
+    "path": "spatial/arrays/FLOWOUT_DIRADJ_DINF.csv",
+    "encoding": "flat_csv",
+    "dtype": "<i4",
+    "shape": [
+      185875
+    ],
+    "metadata": {
+      "SUBBASIN": 0,
+      "TYPE": "0_FLOWOUT_DIRADJ_DINF",
+      "ID": "0_FLOWOUT_DIRADJ_DINF",
+      "DESCRIPTION": "0_FLOWOUT_DIRADJ_DINF",
+      "CELLSNUM": 185875,
+      "INCLUDE_NODATA": "FALSE",
+      "DATATYPE": "INT32",
+      "DATATYPE_OUT": "INT32"
+    },
+    "raw_sha256": "a10510b408175f9c149a327452f6cc905ed1c743b54b56599d918ba6f99273d4",
+    "raw_bytes": 743500
+  },
+  {
+    "filename": "0_FLOWIN_INDEX_DINF",
+    "path": "spatial/arrays/FLOWIN_INDEX_DINF.csv",
+    "encoding": "flat_csv",
+    "dtype": "<i4",
+    "shape": [
+      185875
+    ],
+    "metadata": {
+      "SUBBASIN": 0,
+      "TYPE": "0_FLOWIN_INDEX_DINF",
+      "ID": "0_FLOWIN_INDEX_DINF",
+      "DESCRIPTION": "0_FLOWIN_INDEX_DINF",
+      "CELLSNUM": 185875,
+      "INCLUDE_NODATA": "FALSE",
+      "DATATYPE": "INT32",
+      "DATATYPE_OUT": "INT32"
+    },
+    "raw_sha256": "5ec0c8eb77a6412c04448812b26f3ef4a5baf879a597cf8620229bc01c600b4c",
+    "raw_bytes": 743500
+  },
+  {
+    "filename": "0_FLOWIN_FRACTION_DINF",
+    "path": "spatial/arrays/FLOWIN_FRACTION_DINF.csv",
+    "encoding": "flat_csv",
+    "dtype": "<f4",
+    "shape": [
+      185875
+    ],
+    "metadata": {
+      "SUBBASIN": 0,
+      "TYPE": "0_FLOWIN_FRACTION_DINF",
+      "ID": "0_FLOWIN_FRACTION_DINF",
+      "DESCRIPTION": "0_FLOWIN_FRACTION_DINF",
+      "CELLSNUM": 185875,
+      "INCLUDE_NODATA": "FALSE",
+      "DATATYPE": "FLOAT",
+      "DATATYPE_OUT": "FLOAT"
+    },
+    "raw_sha256": "a1906ede5eba9fdc8b681f33a0612e8dba18c58f3f9957f2aeab59de74829bdf",
+    "raw_bytes": 743500
+  },
+  {
+    "filename": "0_FLOWIN_DIRADJ_DINF",
+    "path": "spatial/arrays/FLOWIN_DIRADJ_DINF.csv",
+    "encoding": "flat_csv",
+    "dtype": "<i4",
+    "shape": [
+      185875
+    ],
+    "metadata": {
+      "SUBBASIN": 0,
+      "TYPE": "0_FLOWIN_DIRADJ_DINF",
+      "ID": "0_FLOWIN_DIRADJ_DINF",
+      "DESCRIPTION": "0_FLOWIN_DIRADJ_DINF",
+      "CELLSNUM": 185875,
+      "INCLUDE_NODATA": "FALSE",
+      "DATATYPE": "INT32",
+      "DATATYPE_OUT": "INT32"
+    },
+    "raw_sha256": "fe015007339ddfe5c72c318f1cb94d70b71ff57b43f3e76c70d4ad5581bed6b4",
+    "raw_bytes": 743500
+  },
+  {
+    "filename": "0_ROUTING_LAYERS_UPDOWN_DINF",
+    "path": "spatial/arrays/ROUTING_LAYERS_UPDOWN_DINF.csv",
+    "encoding": "flat_csv",
+    "dtype": "<i4",
+    "shape": [
+      68907
+    ],
+    "metadata": {
+      "SUBBASIN": 0,
+      "TYPE": "0_ROUTING_LAYERS_UPDOWN_DINF",
+      "ID": "0_ROUTING_LAYERS_UPDOWN_DINF",
+      "DESCRIPTION": "0_ROUTING_LAYERS_UPDOWN_DINF",
+      "CELLSNUM": 68907,
+      "INCLUDE_NODATA": "FALSE",
+      "DATATYPE": "INT32",
+      "DATATYPE_OUT": "INT32"
+    },
+    "raw_sha256": "60ac825453d3b88d6df694e73114162e63ac42f371345ce9caeb9976cb1b92d7",
+    "raw_bytes": 275628
+  },
+  {
+    "filename": "0_ROUTING_LAYERS_DOWNUP_DINF",
+    "path": "spatial/arrays/ROUTING_LAYERS_DOWNUP_DINF.csv",
+    "encoding": "flat_csv",
+    "dtype": "<i4",
+    "shape": [
+      68907
+    ],
+    "metadata": {
+      "SUBBASIN": 0,
+      "TYPE": "0_ROUTING_LAYERS_DOWNUP_DINF",
+      "ID": "0_ROUTING_LAYERS_DOWNUP_DINF",
+      "DESCRIPTION": "0_ROUTING_LAYERS_DOWNUP_DINF",
+      "CELLSNUM": 68907,
+      "INCLUDE_NODATA": "FALSE",
+      "DATATYPE": "INT32",
+      "DATATYPE_OUT": "INT32"
+    },
+    "raw_sha256": "01c364812d97633d459f1c5ba222d3736ade3064426ff8851fa44290865273b8",
+    "raw_bytes": 275628
+  },
+  {
+    "filename": "0_ROUTING_LAYERS_EVEN_DINF",
+    "path": "spatial/arrays/ROUTING_LAYERS_EVEN_DINF.csv",
+    "encoding": "flat_csv",
+    "dtype": "<i4",
+    "shape": [
+      68907
+    ],
+    "metadata": {
+      "SUBBASIN": 0,
+      "TYPE": "0_ROUTING_LAYERS_EVEN_DINF",
+      "ID": "0_ROUTING_LAYERS_EVEN_DINF",
+      "DESCRIPTION": "0_ROUTING_LAYERS_EVEN_DINF",
+      "CELLSNUM": 68907,
+      "INCLUDE_NODATA": "FALSE",
+      "DATATYPE": "INT32",
+      "DATATYPE_OUT": "INT32"
+    },
+    "raw_sha256": "4da46090907b99f84d67a916d905876702adb1b9d27032c5c576ca18a91d3362",
+    "raw_bytes": 275628
+  },
+  {
+    "filename": "0_WEIGHT_M_DAILY",
+    "path": "spatial/arrays/WEIGHT_M_DAILY.csv",
+    "encoding": "flat_csv",
+    "dtype": "<f4",
+    "shape": [
+      547248
+    ],
+    "metadata": {
+      "SUBBASIN": 0,
+      "CELLSNUM": 68406,
+      "INCLUDE_NODATA": "FALSE",
+      "NUM_SITES": 8,
+      "TYPE": "M",
+      "MODE": "DAILY",
+      "DATATYPE_OUT": "FLOAT"
+    },
+    "raw_sha256": "a9b5947e4a9be2f12fa683258824077372b379ec962368e79a3e38e0bbcbb5f8",
+    "raw_bytes": 2188992
+  },
+  {
+    "filename": "0_WEIGHT_M_STORM",
+    "path": "spatial/arrays/WEIGHT_M_STORM.csv",
+    "encoding": "flat_csv",
+    "dtype": "<f4",
+    "shape": [
+      547248
+    ],
+    "metadata": {
+      "SUBBASIN": 0,
+      "CELLSNUM": 68406,
+      "INCLUDE_NODATA": "FALSE",
+      "NUM_SITES": 8,
+      "TYPE": "M",
+      "MODE": "STORM",
+      "DATATYPE_OUT": "FLOAT"
+    },
+    "raw_sha256": "a9b5947e4a9be2f12fa683258824077372b379ec962368e79a3e38e0bbcbb5f8",
+    "raw_bytes": 2188992
+  },
+  {
+    "filename": "0_WEIGHT_P_DAILY",
+    "path": "spatial/arrays/WEIGHT_P_DAILY.csv",
+    "encoding": "flat_csv",
+    "dtype": "<f4",
+    "shape": [
+      136812
+    ],
+    "metadata": {
+      "SUBBASIN": 0,
+      "CELLSNUM": 68406,
+      "INCLUDE_NODATA": "FALSE",
+      "NUM_SITES": 2,
+      "TYPE": "P",
+      "MODE": "DAILY",
+      "DATATYPE_OUT": "FLOAT"
+    },
+    "raw_sha256": "1e39f58685e319b982debbab9eefde4c2c681502aa6d2a1bee6fb8bef9d46525",
+    "raw_bytes": 547248
+  },
+  {
+    "filename": "0_WEIGHT_P_STORM",
+    "path": "spatial/arrays/WEIGHT_P_STORM.csv",
+    "encoding": "flat_csv",
+    "dtype": "<f4",
+    "shape": [
+      136812
+    ],
+    "metadata": {
+      "SUBBASIN": 0,
+      "CELLSNUM": 68406,
+      "INCLUDE_NODATA": "FALSE",
+      "NUM_SITES": 2,
+      "TYPE": "P",
+      "MODE": "STORM",
+      "DATATYPE_OUT": "FLOAT"
+    },
+    "raw_sha256": "1e39f58685e319b982debbab9eefde4c2c681502aa6d2a1bee6fb8bef9d46525",
+    "raw_bytes": 547248
+  },
+  {
+    "filename": "0_PHU0",
+    "path": "spatial/raster/PHU0.tif",
+    "encoding": "geotiff",
+    "dtype": "<f4",
+    "shape": [
+      68406,
+      1
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 1,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "FLOAT",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]",
+      "TYPE": "PHU0",
+      "ID": "0_PHU0",
+      "DESCRIPTION": "PHU0"
+    },
+    "raw_sha256": "a4ebb5b0a096aa548360d469287feaabd80a95a1228fa85f03551cef207bcbc7",
+    "raw_bytes": 273624
+  },
+  {
+    "filename": "0_TMEAN0",
+    "path": "spatial/raster/TMEAN0.tif",
+    "encoding": "geotiff",
+    "dtype": "<f4",
+    "shape": [
+      68406,
+      1
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 1,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "FLOAT",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]",
+      "TYPE": "TMEAN0",
+      "ID": "0_TMEAN0",
+      "DESCRIPTION": "TMEAN0"
+    },
+    "raw_sha256": "46428aff55bf95700fba1d73d06016dedfabe7e3d99ccf24003bf42731e5967d",
+    "raw_bytes": 273624
+  },
+  {
+    "filename": "0_FLOWIN_INDEX_MFDMD",
+    "path": "spatial/arrays/FLOWIN_INDEX_MFDMD.csv",
+    "encoding": "flat_csv",
+    "dtype": "<i4",
+    "shape": [
+      231560
+    ],
+    "metadata": {
+      "SUBBASIN": 0,
+      "TYPE": "0_FLOWIN_INDEX_MFDMD",
+      "ID": "0_FLOWIN_INDEX_MFDMD",
+      "DESCRIPTION": "0_FLOWIN_INDEX_MFDMD",
+      "CELLSNUM": 231560,
+      "INCLUDE_NODATA": "FALSE",
+      "DATATYPE": "INT32",
+      "DATATYPE_OUT": "INT32"
+    },
+    "raw_sha256": "0df9384117002081db35fa20bc6044f7df1d0b4e92cfd9d8d830a3fc392c08bf",
+    "raw_bytes": 926240
+  },
+  {
+    "filename": "0_FLOWIN_DIRADJ_MFDMD",
+    "path": "spatial/arrays/FLOWIN_DIRADJ_MFDMD.csv",
+    "encoding": "flat_csv",
+    "dtype": "<i4",
+    "shape": [
+      231560
+    ],
+    "metadata": {
+      "SUBBASIN": 0,
+      "TYPE": "0_FLOWIN_DIRADJ_MFDMD",
+      "ID": "0_FLOWIN_DIRADJ_MFDMD",
+      "DESCRIPTION": "0_FLOWIN_DIRADJ_MFDMD",
+      "CELLSNUM": 231560,
+      "INCLUDE_NODATA": "FALSE",
+      "DATATYPE": "INT32",
+      "DATATYPE_OUT": "INT32"
+    },
+    "raw_sha256": "3c8e3f09ab0d4bf90ae45f6e1fc8a23b639d6b7ddeb607262915c71eee8dfc25",
+    "raw_bytes": 926240
+  },
+  {
+    "filename": "0_FLOWIN_FRACTION_MFDMD",
+    "path": "spatial/arrays/FLOWIN_FRACTION_MFDMD.csv",
+    "encoding": "flat_csv",
+    "dtype": "<f4",
+    "shape": [
+      231560
+    ],
+    "metadata": {
+      "SUBBASIN": 0,
+      "TYPE": "0_FLOWIN_FRACTION_MFDMD",
+      "ID": "0_FLOWIN_FRACTION_MFDMD",
+      "DESCRIPTION": "0_FLOWIN_FRACTION_MFDMD",
+      "CELLSNUM": 231560,
+      "INCLUDE_NODATA": "FALSE",
+      "DATATYPE": "FLOAT",
+      "DATATYPE_OUT": "FLOAT"
+    },
+    "raw_sha256": "2298bc172ec3cdb5b56b59ffb3f6d3df797f6c9850fc3e2d0450aa116a385e58",
+    "raw_bytes": 926240
+  },
+  {
+    "filename": "0_FLOWOUT_INDEX_MFDMD",
+    "path": "spatial/arrays/FLOWOUT_INDEX_MFDMD.csv",
+    "encoding": "flat_csv",
+    "dtype": "<i4",
+    "shape": [
+      231560
+    ],
+    "metadata": {
+      "SUBBASIN": 0,
+      "TYPE": "0_FLOWOUT_INDEX_MFDMD",
+      "ID": "0_FLOWOUT_INDEX_MFDMD",
+      "DESCRIPTION": "0_FLOWOUT_INDEX_MFDMD",
+      "CELLSNUM": 231560,
+      "INCLUDE_NODATA": "FALSE",
+      "DATATYPE": "INT32",
+      "DATATYPE_OUT": "INT32"
+    },
+    "raw_sha256": "41396b746642ec35cc8dbc579b27632bcd21dac16373248b8c593a4cc3de1b52",
+    "raw_bytes": 926240
+  },
+  {
+    "filename": "0_FLOWOUT_DIRADJ_MFDMD",
+    "path": "spatial/arrays/FLOWOUT_DIRADJ_MFDMD.csv",
+    "encoding": "flat_csv",
+    "dtype": "<i4",
+    "shape": [
+      231560
+    ],
+    "metadata": {
+      "SUBBASIN": 0,
+      "TYPE": "0_FLOWOUT_DIRADJ_MFDMD",
+      "ID": "0_FLOWOUT_DIRADJ_MFDMD",
+      "DESCRIPTION": "0_FLOWOUT_DIRADJ_MFDMD",
+      "CELLSNUM": 231560,
+      "INCLUDE_NODATA": "FALSE",
+      "DATATYPE": "INT32",
+      "DATATYPE_OUT": "INT32"
+    },
+    "raw_sha256": "e34aeea4f8fb58eb9b12486671b315282aad7bd7cd67574cdfc1c59b6c876318",
+    "raw_bytes": 926240
+  },
+  {
+    "filename": "0_FLOWOUT_FRACTION_MFDMD",
+    "path": "spatial/arrays/FLOWOUT_FRACTION_MFDMD.csv",
+    "encoding": "flat_csv",
+    "dtype": "<f4",
+    "shape": [
+      231560
+    ],
+    "metadata": {
+      "SUBBASIN": 0,
+      "TYPE": "0_FLOWOUT_FRACTION_MFDMD",
+      "ID": "0_FLOWOUT_FRACTION_MFDMD",
+      "DESCRIPTION": "0_FLOWOUT_FRACTION_MFDMD",
+      "CELLSNUM": 231560,
+      "INCLUDE_NODATA": "FALSE",
+      "DATATYPE": "FLOAT",
+      "DATATYPE_OUT": "FLOAT"
+    },
+    "raw_sha256": "eaef6157f3baf4aedd94fe4215eea16cbf88aaadae88a8447f317c8c25760980",
+    "raw_bytes": 926240
+  },
+  {
+    "filename": "0_ROUTING_LAYERS_UPDOWN_MFDMD",
+    "path": "spatial/arrays/ROUTING_LAYERS_UPDOWN_MFDMD.csv",
+    "encoding": "flat_csv",
+    "dtype": "<i4",
+    "shape": [
+      68931
+    ],
+    "metadata": {
+      "SUBBASIN": 0,
+      "TYPE": "0_ROUTING_LAYERS_UPDOWN_MFDMD",
+      "ID": "0_ROUTING_LAYERS_UPDOWN_MFDMD",
+      "DESCRIPTION": "0_ROUTING_LAYERS_UPDOWN_MFDMD",
+      "CELLSNUM": 68931,
+      "INCLUDE_NODATA": "FALSE",
+      "DATATYPE": "INT32",
+      "DATATYPE_OUT": "INT32"
+    },
+    "raw_sha256": "7a2f057f6df7e35deebc7faece1e6249f374afb16427e2f58fc08532084356b4",
+    "raw_bytes": 275724
+  },
+  {
+    "filename": "0_ROUTING_LAYERS_DOWNUP_MFDMD",
+    "path": "spatial/arrays/ROUTING_LAYERS_DOWNUP_MFDMD.csv",
+    "encoding": "flat_csv",
+    "dtype": "<i4",
+    "shape": [
+      68931
+    ],
+    "metadata": {
+      "SUBBASIN": 0,
+      "TYPE": "0_ROUTING_LAYERS_DOWNUP_MFDMD",
+      "ID": "0_ROUTING_LAYERS_DOWNUP_MFDMD",
+      "DESCRIPTION": "0_ROUTING_LAYERS_DOWNUP_MFDMD",
+      "CELLSNUM": 68931,
+      "INCLUDE_NODATA": "FALSE",
+      "DATATYPE": "INT32",
+      "DATATYPE_OUT": "INT32"
+    },
+    "raw_sha256": "ea4936d07b15a707b953e0bb27870909555b62419cd3e6e74794a67be8e6b0d4",
+    "raw_bytes": 275724
+  },
+  {
+    "filename": "0_FIELDCAP",
+    "path": "spatial/raster/FIELDCAP.tif",
+    "encoding": "geotiff",
+    "dtype": "<f8",
+    "shape": [
+      68406,
+      9
+    ],
+    "metadata": {
+      "CELLSIZE": 30.00470588235294,
+      "CELLSNUM": 68406,
+      "LAYERS": 9,
+      "NCOLS": 419,
+      "NODATA_VALUE": -9999.0,
+      "NROWS": 293,
+      "XLLCENTER": 559173.025882353,
+      "YLLCENTER": 4894624.6141176475,
+      "DATATYPE": "",
+      "DATATYPE_OUT": "DOUBLE",
+      "INCLUDE_NODATA": "FALSE",
+      "MASK_NAME": "",
+      "PARAM_ABSTRACTION_TYPE": "PHYSICAL",
+      "SRS": "PROJCS[\"NAD83 / UTM zone 10N\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-123],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"26910\"]]"
+    },
+    "raw_sha256": "41d57ddbe9b437e4604de6ce11a660a0fbb18cfdb2534569a96a1bf87b79a207",
+    "raw_bytes": 4925232
+  }
+]

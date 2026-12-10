@@ -1,0 +1,18 @@
+[
+  {
+    "TYPE": "P",
+    "UNIT": "mm"
+  },
+  {
+    "TYPE": "RM",
+    "UNIT": "%"
+  },
+  {
+    "TYPE": "TMAX",
+    "UNIT": "deg C"
+  },
+  {
+    "TYPE": "TMIN",
+    "UNIT": "deg C"
+  }
+]
