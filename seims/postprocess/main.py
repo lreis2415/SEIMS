@@ -22,7 +22,10 @@ def main():
     """Main workflow."""
     cfg = parse_ini_configuration()
 
-    TimeSeriesPlots(cfg).generate_plots()
+    plots = TimeSeriesPlots(cfg)
+    plots.generate_plots()
+    if cfg.export_comparison:
+        plots.export_comparison()
 
 
 if __name__ == "__main__":

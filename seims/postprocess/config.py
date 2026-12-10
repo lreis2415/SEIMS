@@ -51,6 +51,11 @@ class PostConfig(object):
         self.cali_etime = parse_datetime_from_ini(cf, 'OPTIONAL_PARAMETERS', 'cali_time_end')
         self.vali_stime = parse_datetime_from_ini(cf, 'OPTIONAL_PARAMETERS', 'vali_time_start')
         self.vali_etime = parse_datetime_from_ini(cf, 'OPTIONAL_PARAMETERS', 'vali_time_end')
+        # Label the stored values without rescaling them (storm forcing can be mm/h).
+        self.export_comparison = cf.getboolean('OPTIONAL_PARAMETERS', 'export_comparison',
+                                                fallback=False)
+        self.precipitation_unit = cf.get('OPTIONAL_PARAMETERS', 'precipitation_unit',
+                                        fallback='mm')
 
         if not self.cali_stime or not self.cali_etime or self.cali_stime >= self.cali_etime:
             raise ValueError("Wrong time settings of calibration in [OPTIONAL_PARAMETERS]!")

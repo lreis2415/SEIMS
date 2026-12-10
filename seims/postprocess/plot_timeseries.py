@@ -14,6 +14,9 @@ from __future__ import absolute_import, unicode_literals
 
 import os
 import sys
+import csv
+import json
+import numpy as np
 from datetime import datetime
 
 if os.path.abspath(os.path.join(sys.path[0], '..')) not in sys.path:
@@ -58,6 +61,7 @@ class TimeSeriesPlots(object):
         self.plot_vars = cfg.plot_vars
         self.plot_cfg = cfg.plot_cfg  # type: PlotConfig
         self.timestep = cfg.model_cfg.timestep
+        self.precipitation_unit = cfg.precipitation_unit
         # UTCTIME, calibration period
         self.stime = cfg.cali_stime
         self.etime = cfg.cali_etime
@@ -146,6 +150,45 @@ class TimeSeriesPlots(object):
             if not empty_data:
                 calculate_statistics(self.vali_sim_obs_dict)
 
+    def export_comparison(self):
+        """Write the observations, current simulation and event metrics used in plots."""
+        if not self.sim_obs_dict:
+            return
+        for variable, values in self.sim_obs_dict.items():
+            dates = values[DataValueFields.utc]
+            observed = np.asarray(values["Obs"], dtype=float)
+            simulated = np.asarray(values["Sim"], dtype=float)
+            if len(observed) < 2 or not np.isfinite(observed).all() or not np.isfinite(simulated).all():
+                raise ValueError("Event statistics require complete finite data")
+            with open(os.path.join(self.ws, variable + "_comparison.csv"), "w", newline="") as stream:
+                writer = csv.writer(stream)
+                writer.writerow(["time_utc", "observed", "simulated"])
+                writer.writerows(zip(dates, observed, simulated))
+            stats = {name: float(values[name]) for name in
+                     ("NSE", "R-square", "RMSE", "PBIAS", "RSR")
+                     if name in values}
+            stats["count"] = len(dates)
+            if observed.std() > 0 and simulated.std() > 0:
+                correlation = float(np.corrcoef(observed, simulated)[0, 1])
+                stats["KGE"] = float(1. - np.sqrt((correlation - 1.)**2 +
+                    (simulated.std()/observed.std() - 1.)**2 +
+                    (simulated.mean()/observed.mean() - 1.)**2))
+            peak_time = dates[int(np.argmax(observed))]
+            window = [i for i, date in enumerate(dates)
+                      if -43200 <= (date - peak_time).total_seconds() < 43200]
+            peak_index = window[int(np.argmax(simulated[window]))]
+            stats.update(first_peak_sim_m3s=float(simulated[peak_index]),
+                         first_peak_obs_m3s=float(observed.max()),
+                         peak_error_pct=float(100.*(simulated[peak_index]/observed.max()-1.)),
+                         first_peak_time_error_min=(dates[peak_index]-peak_time).total_seconds()/60.,
+                         peak_time_sim=str(dates[peak_index]), peak_time_obs=str(peak_time),
+                         sim_volume_m3=float(simulated.sum()*self.timestep),
+                         obs_volume_m3=float(observed.sum()*self.timestep),
+                         PBIAS_convention="100 * sum(simulated - observed) / sum(observed)")
+            with open(os.path.join(self.ws, variable + "_statistics.json"), "w") as stream:
+                json.dump(stats, stream, indent=2, allow_nan=False)
+                stream.write("\n")
+
     def generate_plots(self):
         """Generate hydrographs of discharge, sediment, nutrient (amount or concentrate), etc."""
         # set ticks direction, in or out
@@ -161,7 +204,7 @@ class TimeSeriesPlots(object):
         cali_str = 'Calibration'
         vali_str = 'Validation'
         pcp_str = 'Precipitation'
-        pcpaxis_str = 'Precipitation (mm)'
+        pcpaxis_str = 'Precipitation (%s)' % self.precipitation_unit
         xaxis_str = 'Date time'
         if self.plot_cfg.plot_cn:
             plt.rcParams['axes.unicode_minus'] = False
@@ -170,7 +213,7 @@ class TimeSeriesPlots(object):
             cali_str = u'率定期'
             vali_str = u'验证期'
             pcp_str = u'降水'
-            pcpaxis_str = u'降水 (mm)'
+            pcpaxis_str = u'降水 (%s)' % self.precipitation_unit
             xaxis_str = u'时间'
 
         sim_date = list(self.sim_data_dict.keys())
@@ -219,7 +262,8 @@ class TimeSeriesPlots(object):
             # format the ticks date axis
             date_fmt = mdates.DateFormatter('%m-%d-%y')  # for daily, or coarser timestep
             if self.timestep < 86400:
-                date_fmt = mdates.DateFormatter('%H:%M')
+                span = self.sim_data_value[-1][0] - self.sim_data_value[0][0]
+                date_fmt = mdates.DateFormatter('%m-%d\n%H:%M' if span.days >= 1 else '%H:%M')
             # autodates = mdates.AutoDateLocator()
             # days = mdates.DayLocator(bymonthday=range(1, 32), interval=4)
             # months = mdates.MonthLocator()
@@ -252,7 +296,7 @@ class TimeSeriesPlots(object):
             pcp_date = [v[0] for v in self.pcp_date_value]
             preci = [v[1] for v in self.pcp_date_value]
             p3 = ax2.bar(pcp_date, preci, label=pcp_str, color='blue', linewidth=0,
-                         align='center',width=0.01)
+                         align='center', width=0.8 * self.timestep / 86400.)
             ax2.set_ylim(float(max(preci)) * 2.1, float(min(preci)) * 0.3)
             # draw a dash line to separate calibration and validation period
             delta_dt = (self.sim_data_value[-1][0] - self.sim_data_value[0][0]) // 9

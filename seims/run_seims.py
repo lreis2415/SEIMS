@@ -162,6 +162,8 @@ class ParseSEIMSConfig(object):
         task_name (str): Specific task name of the model or submodel, default is "SingleRun"
         simu_mode (int): Simulation mode, 0 (DAILY), 1 (STORM)
         timestep (int): Timestep
+        import_config (bool): Import local model input/output and calibration files before CLI run
+        filein_mongo (int): Load the simulation period from FILE_IN in MongoDB when set to 1
         db_name (str): Name of main database stored in MongoDB, default is dirname of `model_dir`
         version (str): Version of SEIMS main program, can be `MPI` or `OMP` (default)
         mpi_bin (str): Path of MPI executable file, e.g., /usr/bin/mpirun
@@ -200,6 +202,8 @@ class ParseSEIMSConfig(object):
         self.task_name = ''  # type: AnyStr
         self.simu_mode = 0  # type: int
         self.timestep = 86400  # type: int
+        self.import_config = False  # type: bool
+        self.filein_mongo = 0  # type: int
         self.db_name = ''  # type: AnyStr
         self.version = 'OMP'  # type: AnyStr
         self.mpi_bin = ''  # type: AnyStr
@@ -262,6 +266,12 @@ class ParseSEIMSConfig(object):
                                           valtyp=int, defvalue=0)
         self.timestep = get_option_value(cf, sec_name, 'timestep',
                                          valtyp=int, defvalue=86400)
+        self.import_config = get_option_value(cf, sec_name, 'import_config',
+                                              valtyp=bool, defvalue=False)
+        self.filein_mongo = get_option_value(cf, sec_name, 'filein_mongo',
+                                             valtyp=int, defvalue=0)
+        if self.filein_mongo not in (0, 1):
+            raise ValueError('FILEIN_MONGO must be 0 or 1!')
 
         self.version = get_option_value(cf, sec_name, 'version')
         if not self.version or self.version not in ['MPI', 'mpi']:
@@ -309,6 +319,7 @@ class ParseSEIMSConfig(object):
                             'task_name': self.task_name,
                             'simu_mode': self.simu_mode,
                             'timestep': self.timestep,
+                            'filein_mongo': self.filein_mongo,
                             'db_name': self.db_name,
                             'version': self.version, 'mpi_bin': self.mpi_bin,
                             'hosts_opt': self.hosts_opt, 'hostfile': self.hostfile,
@@ -896,9 +907,16 @@ class MainSEIMS(object):
         model_out_spec_coll = maindb[DBTableNames.main_fileout_spec]
         model_out_spec_coll.delete_many({ModelCfgFields.configname: cur_cfg,
                                          ModelCfgFields.taskname: cur_task})
-        model_out_spec_coll.create_index([(ModelCfgFields.configname, 1),
-                                          (ModelCfgFields.taskname, 1),
-                                          (ModelCfgFields.output_id, 1)], unique=True)
+        # One variable can have several time windows with distinct output files.
+        # Replace the older variable-only unique index if a database has it.
+        output_key = [(ModelCfgFields.configname, 1),
+                      (ModelCfgFields.taskname, 1),
+                      (ModelCfgFields.output_id, 1)]
+        for index_name, index in model_out_spec_coll.index_information().items():
+            if index.get('unique') and list(index['key']) == output_key:
+                model_out_spec_coll.drop_index(index_name)
+        model_out_spec_coll.create_index(output_key + [(ModelCfgFields.filename, 1)],
+                                         unique=True)
         # read all available output id
         model_out_coll = maindb[DBTableNames.main_fileout]
         model_out_id_default = list()
@@ -1140,15 +1158,19 @@ def create_run_model(modelcfg_dict, scenario_id=-1, calibration_id=-1, subbasin_
 
 
 def main():
-    """Run SEIMS-based watershed model with configuration file."""
+    """Run a model with ``-ini``; optionally import its local configuration first."""
     cf = get_config_parser()
     runmodel_cfg = ParseSEIMSConfig(cf)
     seims_obj = MainSEIMS(args_dict=runmodel_cfg.ConfigDict)
+    if runmodel_cfg.import_config:
+        seims_obj.ImportModelIOConfiguration()
+        seims_obj.ImportCalibratedParameters()
     seims_obj.run()
 
     for log in seims_obj.runlogs:
         print(log)
+    return 0 if seims_obj.run_success else 1
 
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())
