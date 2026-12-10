@@ -10,13 +10,22 @@
 """
 from __future__ import absolute_import, unicode_literals
 
+import csv
+import hashlib
+import json
 import os
 import sys
+from datetime import datetime
+from uuid import uuid4
 
 if os.path.abspath(os.path.join(sys.path[0], '..')) not in sys.path:
     sys.path.insert(0, os.path.abspath(os.path.join(sys.path[0], '..')))
 
+import numpy as np
+from gridfs import GridFS
+from osgeo import gdal
 from pygeoc.utils import UtilClass, FileClass
+from pymongo import MongoClient
 
 from utility import status_output, DEFAULT_NODATA, mask_rasterio
 from preprocess.config import SpatialNamesUtils, PreprocessConfig
@@ -30,7 +39,7 @@ from preprocess.db_import_sites import ImportHydroClimateSites
 from preprocess.db_import_stream_parameters import ImportReaches2Mongo
 from preprocess.db_mongodb import ConnectMongoDB, MongoQuery
 from preprocess.sp_extraction import extract_spatial_parameters
-from preprocess.text import DBTableNames, SubbsnStatsName
+from preprocess.text import DBTableNames, DataValueFields, FieldNames, RasterMetadata, SubbsnStatsName
 
 
 class ImportMongodbClass(object):
@@ -183,6 +192,186 @@ class ImportMongodbClass(object):
                        cfg.hostname, cfg.port,
                        cfg.spatial_db, DBTableNames.gridfs_spatial, n_subbasins)
             UtilClass.run_command(str_cmd)
+
+    @staticmethod
+    def _read_prepared_json(path):
+        with path.open(encoding='utf-8') as stream:
+            return json.load(stream)
+
+    @staticmethod
+    def _prepared_input_digest(directory, paths):
+        """Record the identity of the files used to build the databases."""
+        digest = hashlib.sha256()
+        for path in sorted(set(paths)):
+            digest.update(path.relative_to(directory).as_posix().encode('utf-8') + b'\0')
+            with path.open('rb') as stream:
+                for block in iter(lambda: stream.read(1024 * 1024), b''):
+                    digest.update(block)
+        return digest.hexdigest()
+
+    @staticmethod
+    def _prepared_value(value, kind):
+        if kind in ('date', 'datetime'):
+            return datetime.fromisoformat(value)
+        if kind in ('int32', 'int64', 'integer', 'int'):
+            return int(value)
+        if kind in ('double', 'float32', 'float64', 'float'):
+            return float(value)
+        if kind in ('bool', 'boolean'):
+            return value.lower() in ('true', '1')
+        return value
+
+    @staticmethod
+    def _insert_prepared_rows(collection, rows, date_columns=()):
+        """Write model or time series records without holding a full CSV in memory."""
+        batch = []
+        count = 0
+        for source in rows:
+            row = dict(source)
+            for field in date_columns:
+                if row.get(field) is not None:
+                    row[field] = datetime.fromisoformat(row[field])
+            batch.append(row)
+            count += 1
+            if len(batch) == 2000:
+                collection.insert_many(batch)
+                batch = []
+        if batch:
+            collection.insert_many(batch)
+        if count == 0 and collection.name not in collection.database.list_collection_names():
+            collection.database.create_collection(collection.name)
+        return count
+
+    @staticmethod
+    def _read_prepared_spatial(directory, entry, mask):
+        """Reconstruct the original GridFS array from a GeoTIFF or CSV."""
+        path = directory / entry['path']
+        if entry['encoding'] == 'flat_csv':
+            array = np.loadtxt(str(path), delimiter=',', skiprows=1, dtype=entry['dtype'])
+        elif entry['encoding'] == 'geotiff':
+            raster = gdal.Open(str(path))
+            if raster is None:
+                raise ValueError('Cannot read prepared raster: %s' % path)
+            bands = raster.ReadAsArray()
+            if bands.ndim == 2:
+                bands = bands[np.newaxis, :, :]
+            if entry['metadata'].get(RasterMetadata.inc_nodata) == 'TRUE':
+                array = bands.transpose(1, 2, 0)
+            else:
+                array = bands[:, mask].T
+        else:
+            raise ValueError('Unsupported prepared spatial format: %s' % entry['encoding'])
+        raw = np.ascontiguousarray(array.reshape(entry['shape']), dtype=entry['dtype']).tobytes()
+        if hashlib.sha256(raw).hexdigest() != entry['raw_sha256']:
+            raise ValueError('Prepared spatial values differ: %s' % entry['filename'])
+        return raw
+
+    @classmethod
+    def import_prepared_inputs(cls, cf):
+        """Build fresh model and climate databases from finalized CSV, GeoTIFF and JSON inputs."""
+        from pathlib import Path
+
+        directory = Path(cf.get('PATH', 'BASE_DATA_DIR')).resolve()
+        host = cf.get('MONGODB', 'HOSTNAME', fallback='127.0.0.1')
+        port = cf.getint('MONGODB', 'PORT', fallback=27017)
+        model_name = cf.get('MONGODB', 'SpatialDBName')
+        climate_name = cf.get('MONGODB', 'ClimateDBName')
+        if model_name == climate_name:
+            raise ValueError('Model and climate database names must differ')
+
+        tables_file = directory / 'model/tables.json'
+        catalog_file = directory / 'spatial/catalog.json'
+        grid_file = directory / 'spatial/grid.json'
+        schema_file = directory / 'climate/schema.json'
+        model_tables = cls._read_prepared_json(tables_file)
+        spatial_catalog = cls._read_prepared_json(catalog_file)
+        grid = cls._read_prepared_json(grid_file)
+        climate_tables = cls._read_prepared_json(schema_file)['collections']
+        observation_paths = sorted((directory / 'observed').glob('observed_*_utc.csv'))
+        if not observation_paths:
+            raise ValueError('No prepared observation CSV files found in %s' % directory)
+
+        input_paths = [tables_file, catalog_file, grid_file, schema_file]
+        input_paths.extend(directory / table['path'] for table in model_tables)
+        input_paths.extend(directory / entry['path'] for entry in spatial_catalog)
+        input_paths.extend(directory / table['file'] for table in climate_tables.values())
+        input_paths.extend(observation_paths)
+        identity = cls._prepared_input_digest(directory, input_paths)
+
+        mask_raster = gdal.Open(str(directory / 'spatial/raster/SUBBASIN.tif'))
+        if mask_raster is None:
+            raise ValueError('Prepared SUBBASIN raster is missing')
+        mask = mask_raster.ReadAsArray() != grid['nodata']
+
+        with MongoClient(host, port, serverSelectionTimeoutMS=10000) as client:
+            client.admin.command('ping')
+            existing = client.list_database_names()
+            if model_name in existing or climate_name in existing:
+                raise ValueError('Use unused database names for prepared input import')
+
+            model, climate = client[model_name], client[climate_name]
+            token = uuid4().hex
+            owner = {'_id': 'owner', 'token': token, 'input_sha256': identity}
+            attempted = []
+            time_series_fields = [(DataValueFields.timestep, 1), (DataValueFields.utc, 1)]
+            try:
+                # A fixed document ID prevents concurrent imports from claiming the same database.
+                for database in (model, climate):
+                    attempted.append(database)
+                    database.PREPARED_CASE_OWNER.insert_one(dict(owner))
+
+                for table in model_tables:
+                    name = table['collection']
+                    rows = cls._read_prepared_json(directory / table['path'])
+                    if name == DBTableNames.main_sitelist:
+                        for row in rows:
+                            row[FieldNames.db] = climate_name
+                    cls._insert_prepared_rows(model[name], rows, table['date_columns'])
+
+                model.create_collection(DBTableNames.gridfs_spatial)
+                spatial_files = GridFS(model, DBTableNames.gridfs_spatial)
+                for entry in spatial_catalog:
+                    spatial_files.put(cls._read_prepared_spatial(directory, entry, mask),
+                                      filename=entry['filename'], metadata=entry['metadata'])
+
+                for name, table in climate_tables.items():
+                    path = directory / table['file']
+                    if table['format'] == 'csv':
+                        fields = table['fields']
+                        with path.open(newline='', encoding='utf-8') as stream:
+                            rows = ({key: cls._prepared_value(value, fields.get(key, 'string'))
+                                     for key, value in row.items()} for row in csv.DictReader(stream))
+                            count = cls._insert_prepared_rows(climate[name], rows)
+                    else:
+                        count = cls._insert_prepared_rows(climate[name], cls._read_prepared_json(path),
+                                                          table.get('date_columns', ()))
+                    if count != table['rows']:
+                        raise ValueError('Prepared table row count differs: %s' % name)
+                climate[DBTableNames.data_values].create_index(
+                    [(DataValueFields.type, 1), (DataValueFields.id, 1)] + time_series_fields,
+                    unique=True)
+
+                # The prepared observation CSVs represent 5-minute discharge at outlet station 1.
+                measurement = climate[DBTableNames.observes]
+                count = 0
+                for path in observation_paths:
+                    with path.open(newline='', encoding='utf-8') as stream:
+                        rows = ({DataValueFields.id: 1, DataValueFields.type: 'Q',
+                                 DataValueFields.timestep: 300,
+                                 DataValueFields.utc: datetime.fromisoformat(row['time']),
+                                 DataValueFields.value: float(row['obs_q'])}
+                                for row in csv.DictReader(stream))
+                        count += cls._insert_prepared_rows(measurement, rows)
+                measurement.create_index(
+                    [(DataValueFields.id, 1), (DataValueFields.type, 1)] + time_series_fields,
+                    unique=True)
+                print('Prepared model %s and climate %s imported. Observation rows: %d' %
+                      (model_name, climate_name, count))
+            except BaseException:
+                for database in attempted:
+                    if database.PREPARED_CASE_OWNER.find_one({'_id': 'owner', 'token': token}):
+                        client.drop_database(database.name)
+                raise
 
     @staticmethod
     def workflow(cfg):  # type: (PreprocessConfig) -> None
