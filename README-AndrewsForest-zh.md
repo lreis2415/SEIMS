@@ -32,7 +32,7 @@ python -m pip check
 如果环境名已存在，可以更换名称。`pip check` 如果报告冲突，需先解决依赖问题。
 
 ## 4. 编译程序
-
+先安装好CMake、C/C++ 编译器、支持 OpenMP 的工具链、MPI、GDAL 和 MongoDB C 驱动
 安装好编译依赖后，在仓库根目录执行：
 
 ```bash
@@ -41,23 +41,23 @@ cmake --build build --parallel 4
 cmake --install build
 ```
 
-安装后的程序位于 `build/bin/`，应包括 `seims_omp`、`grid_layering`、`mask_rasterio`、`iuh` 和 TauDEM 程序。如果 CMake 找不到依赖，或 macOS 默认编译器不支持 OpenMP，需要根据本机安装位置指定编译器和依赖路径。上述命令尚未在所有平台验证。
+安装后的程序位于 `build/bin/`，应包括 `seims_omp`、`grid_layering`、`mask_rasterio`、`iuh` 和 TauDEM 程序。如果 CMake 找不到依赖，或 macOS 默认编译器不支持 OpenMP，需要根据本机安装位置指定编译器和依赖路径。
 
 ## 5. 启动 MongoDB 并运行预处理
 
 启动本机 MongoDB 服务，确认可以连接 `127.0.0.1:27017`。本机已有 MongoDB 时无需重复安装。请使用空的 `andrews_model` 和 `andrews_climate` 数据库；若修改端口，需要同步修改预处理、运行和后处理 INI。
 
-配置文件为 `data/AndrewsForest/model_configs/preprocess.ini`，河道划分阈值 `AccThreshold` 为 `150`。运行：
+配置文件为 `data/AndrewsForest/model_configs/preprocess.ini`。运行：
 
 ```bash
 python seims/preprocess/main.py -ini data/AndrewsForest/model_configs/preprocess.ini
 ```
 
-程序调用 TauDEM、grid_layering 等工具，将空间和模型数据保存到 MongoDB 的 `andrews_model`，将气象及观测数据保存到 `andrews_climate`。中间文件位于 `data/AndrewsForest/workspace_preprocess/`。完成时会显示 `SEIMS preprocess done`，仍需检查运行日志。
+程序调用 TauDEM、grid_layering 等工具，将空间和模型数据保存到 MongoDB 的 `andrews_model`，将气象及观测数据保存到 `andrews_climate`。中间文件位于 `data/AndrewsForest/workspace_preprocess/`。
 
 ## 6. 运行模型
 
-模型配置位于 `data/AndrewsForest/andrews_model/`。例如 `P_D8_1994/` 中包含 `file.in`（模拟时段）、`file.out`（输出项）、`param.cali`（参数）和 `config.fig`（绘图配置）。
+模型配置位于 `data/AndrewsForest/andrews_model/`。例如 `P_D8_1994/` 中包含 `file.in`、`file.out`、`param.cali` 和 `config.fig`。
 
 运行 D8、1994 年组合：
 
@@ -89,5 +89,3 @@ python seims/postprocess/main.py -ini data/AndrewsForest/model_configs/postproce
 ```
 
 其他组合替换为对应的 INI 文件名。图和 `Q_statistics.json` 等结果保存在对应的 `OUTPUT_...` 文件夹中。
-
-目前已使用本机已有环境和编译程序，从空数据库完成预处理，并验证 D8、1994 年模拟及后处理。其他电脑从头安装和全部组合仍需验证。预处理日志可能提示找不到 `storm/param.cali`，请结合后续运行结果检查。
