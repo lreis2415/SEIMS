@@ -237,3 +237,7 @@ WaterBalance,Bottom_fast_fraction,Bottom excess fast routing fraction,none,PERCO
 Groundwater,Shallow_trigger_mm,Deep storage trigger for shallow recharge,mm,GW_RSVR,1000000000,1000000000,VC,1000000000,0,FLT
 Groundwater,Shallow_fraction,Recharge fraction entering shallow storage,none,GW_RSVR,0,0,VC,1,0,FLT
 Groundwater,Shallow_tau_h,Shallow release time constant,h,GW_RSVR,24,24,VC,500,0.001,FLT
+Discharge,Kh_ratio,Ratio of lateral to vertical saturated hydraulic conductivity,none,SSR_KIT,1,-9999,VC,25000,0,FLT
+Discharge,K_decay_factor,Lateral conductivity decay factor,none,SSR_KIT,0,-9999,VC,10,0,FLT
+Discharge,Depth_threshold_ratio,Relative depth threshold for transmissivity,none,SSR_KIT,0.7,-9999,VC,0.95,0.05,FLT
+WaterBalance,Bedrock_kv,Vertical conductivity of soil bedrock interface,mm/hr,PERCO_DARCY,-1,-9999,VC,100,-1,FLT
