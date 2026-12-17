@@ -1,0 +1,5 @@
+Type,VarName,Name,Unit
+P,PREC,Precipitation,mm
+TMAX,TMAX,Maximum Temperature,deg C
+TMIN,TMIN,Minimum Temperature,deg C
+RM,RM,Relative Humidity,%
