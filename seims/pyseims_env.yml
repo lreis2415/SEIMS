@@ -7,7 +7,7 @@
 #
 #   conda activate pyseims
 #   pip install --timeout 1000 "https://github.com/soravux/scoop/archive/master.zip"
-#   pip install --timeout 1000 "https://github.com/DEAP/deap/archive/master.zip"
+#   pip install --timeout 1000 "DEAP<1.4"
 #   pip install --timeout 1000 "https://github.com/lreis2415/PyGeoC/archive/master.zip"
 #
 #
@@ -19,6 +19,7 @@ channels:
   - defaults
 dependencies:
   - python=3.9
+  - numpy<2
   - gdal<3.6
   - Shapely
   - matplotlib
